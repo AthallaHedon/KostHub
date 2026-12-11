@@ -1,0 +1,14 @@
+{
+  "name": "kosthub",
+  "version": "1.0.0",
+  "description": "KostHub — platform cari & sewa kost sekitar UNPAM Pamulang",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "reset": "node -e \"require('fs').rmSync('data/db.json',{force:true});console.log('Database direset. Jalankan npm start.')\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

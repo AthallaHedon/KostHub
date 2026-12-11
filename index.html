@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KostHub - Cari Kost Mahasiswa UNPAM</title>
+    <!-- Import Google Fonts (Plus Jakarta Sans) -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+body {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #FAFAF9; /* Sesuaikan dengan background Figma */
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+</style>
+</head>
+<body>
+
+    <!-- PASTE KODE DARI FIGMA DI SINI -->
+    <div style="width: 100%; max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column;">
+       <!-- (Seluruh kode panjang dari plugin kamu letakkan di sini) -->
+<div style="width: 1280px; height: 3378px; background: #FAFAF9; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+  <div style="width: 1280px; min-height: 632px; background: #FAFAF9; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+    <div style="align-self: stretch; background: rgba(255, 255, 255, 0.85); border-bottom: 0.67px rgba(226, 232, 240, 0.80) solid; backdrop-filter: blur(12px); flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+      <div style="width: 1280px; height: 64px; max-width: 1280px; padding-left: 32px; padding-right: 32px; justify-content: space-between; align-items: center; display: inline-flex">
+        <div style="justify-content: flex-start; align-items: center; gap: 10px; display: flex">
+          <div style="width: 36px; height: 36px; background: linear-gradient(135deg, #FF6900 0%, #F54900 100%); box-shadow: 0px 2px 4px -2px rgba(245, 73, 0, 0.25), 0px 4px 6px -1px rgba(245, 73, 0, 0.25); border-radius: 16.80px; justify-content: center; align-items: center; display: flex">
+            <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+              <div style="width: 3.33px; height: 4.17px; left: 8.33px; top: 13.33px; position: absolute; outline: 1.67px white solid; outline-offset: -0.83px"></div>
+              <div style="width: 16.67px; height: 11.67px; left: 1.67px; top: 5.83px; position: absolute; outline: 1.67px white solid; outline-offset: -0.83px"></div>
+              <div style="width: 10px; height: 15px; left: 5px; top: 2.50px; position: absolute; outline: 1.67px white solid; outline-offset: -0.83px"></div>
+            </div>
+          </div>
+          <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div><span style="color: #0F172B; font-size: 20px; font-family: Plus Jakarta Sans; font-weight: 800; line-height: 28px; word-wrap: break-word">Kost</span><span style="color: #F54900; font-size: 20px; font-family: Plus Jakarta Sans; font-weight: 800; line-height: 28px; word-wrap: break-word">Hub</span></div>
+          </div>
+        </div>
+        <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+          <div style="padding-left: 12px; padding-right: 12px; padding-top: 8px; padding-bottom: 8px; border-radius: 12px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="color: #45556C; font-size: 14px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 20px; word-wrap: break-word">Cari Kost</div>
+          </div>
+          <div style="padding-left: 12px; padding-right: 12px; padding-top: 8px; padding-bottom: 8px; border-radius: 12px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="color: #45556C; font-size: 14px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 20px; word-wrap: break-word">Riwayat Sewa</div>
+          </div>
+          <div style="padding-left: 12px; padding-right: 12px; padding-top: 8px; padding-bottom: 8px; border-radius: 12px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="color: #45556C; font-size: 14px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 20px; word-wrap: break-word">Kelola Kost</div>
+          </div>
+        </div>
+        <div style="justify-content: flex-start; align-items: center; gap: 8px; display: flex">
+          <div style="width: 65px; height: 32px; position: relative">
+            <div style="height: 32px; padding-left: 10px; padding-right: 10px; left: 0px; top: 0px; position: absolute; border-radius: 12px; outline: 0.67px rgba(0, 0, 0, 0) solid; outline-offset: -0.67px; justify-content: center; align-items: center; gap: 6px; display: inline-flex">
+              <div style="text-align: center; color: #0F172B; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 500; line-height: 20px; word-wrap: break-word">Masuk</div>
+            </div>
+          </div>
+          <div style="width: 106.47px; height: 32px; position: relative">
+            <div style="height: 32px; padding-left: 10px; padding-right: 10px; left: 0px; top: 0px; position: absolute; background: #F54900; border-radius: 12px; outline: 0.67px rgba(0, 0, 0, 0) solid; outline-offset: -0.67px; justify-content: center; align-items: center; gap: 6px; display: inline-flex">
+              <div style="text-align: center; color: #FAFAFA; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 500; line-height: 20px; word-wrap: break-word">Daftar Gratis</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="width: 1280px; flex: 1 1 0; min-height: 632px; position: relative; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+      <div style="align-self: stretch; height: 721.08px; position: relative"></div>
+      <div style="width: 100%; max-width: 1280px; padding-left: 32px; padding-right: 32px; padding-top: 64px; padding-bottom: 64px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+        <div style="align-self: stretch; justify-content: space-between; align-items: flex-end; display: inline-flex">
+          <div style="width: 407.55px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="color: #F54900; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 700; text-transform: uppercase; line-height: 16px; letter-spacing: 2.16px; word-wrap: break-word">Rekomendasi</div>
+            </div>
+            <div style="width: 407.55px; height: 44px; padding-top: 8px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="color: #0F172B; font-size: 30px; font-family: Plus Jakarta Sans; font-weight: 800; line-height: 36px; word-wrap: break-word">Kost Pilihan di Sekitar UNPAM</div>
+            </div>
+          </div>
+          <div style="justify-content: flex-start; align-items: center; gap: 6px; display: flex">
+            <div style="color: #F54900; font-size: 14px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 20px; word-wrap: break-word">Lihat semua kost</div>
+            <div style="width: 16px; height: 16px; position: relative; overflow: hidden">
+              <div style="width: 4.67px; height: 9.33px; left: 8px; top: 3.33px; position: absolute; outline: 1.33px #F54900 solid; outline-offset: -0.67px"></div>
+            </div>
+          </div>
+        </div>
+        <div style="align-self: stretch; padding-top: 32px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+          <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="align-self: stretch; align-self: stretch; background: white; box-shadow: 0px 1px 2px -1px rgba(0, 0, 0, 0.10), 0px 1px 3px rgba(0, 0, 0, 0.10); overflow: hidden; border-radius: 21.60px; outline: 0.67px #E2E8F0 solid; outline-offset: -0.67px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+              <div style="align-self: stretch; height: 291px; position: relative; background: #F1F5F9; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <img style="align-self: stretch; height: 291px; position: relative" src="https://placehold.co/388x291" />
+                <div style="width: 46.93px; height: 20px; padding-left: 8px; padding-right: 8px; padding-top: 2px; padding-bottom: 2px; left: 12px; top: 12px; position: absolute; background: #DFF2FE; overflow: hidden; border-radius: 31.20px; justify-content: center; align-items: center; gap: 4px; display: inline-flex">
+                  <div style="color: #0069A8; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Putra</div>
+                </div>
+                <div style="width: 87.22px; height: 20px; padding-left: 8px; padding-right: 8px; padding-top: 2px; padding-bottom: 2px; left: 288.78px; top: 12px; position: absolute; opacity: 0.59; background: #F54900; overflow: hidden; border-radius: 31.20px; justify-content: center; align-items: center; gap: 4px; display: inline-flex">
+                  <div style="color: white; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Sisa 2 kamar</div>
+                </div>
+              </div>
+              <div style="align-self: stretch; flex: 1 1 0; padding: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: flex">
+                <div style="width: 356px; height: 24px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #0F172B; font-size: 16px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 24px; word-wrap: break-word">Kost Siliwangi Student Lodge</div>
+                </div>
+                <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 6px; display: inline-flex">
+                  <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                    <div style="width: 9.33px; height: 11.67px; left: 2.33px; top: 1.17px; position: absolute; outline: 1.17px #F54900 solid; outline-offset: -0.58px"></div>
+                    <div style="width: 3.50px; height: 3.50px; left: 5.25px; top: 4.08px; position: absolute; outline: 1.17px #F54900 solid; outline-offset: -0.58px"></div>
+                  </div>
+                  <div style="width: 184.80px; height: 16px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">UNPAM Pusat · 300 m ke kampus</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 12px; display: inline-flex">
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 2.33px; height: 1.46px; left: 3.50px; top: 10.21px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 2.33px; height: 1.46px; left: 3.50px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 2.33px; height: 1.46px; left: 8.17px; top: 10.21px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 2.33px; height: 1.46px; left: 8.17px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.08px; height: 3.50px; left: 5.83px; top: 8.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 1.75px; height: 5.25px; left: 8.17px; top: 1.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.67px; height: 1.75px; left: 1.17px; top: 5.25px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 0.88px; height: 2.33px; left: 10.79px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.67px; height: 1.75px; left: 8.17px; top: 7px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 0.88px; height: 2.33px; left: 2.33px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 1.75px; height: 5.25px; left: 4.08px; top: 7px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.08px; height: 3.50px; left: 4.08px; top: 1.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">AC</div>
+                  </div>
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 1.17px; height: 1.17px; left: 4.67px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 9.33px; height: 9.34px; left: 2.33px; top: 1.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Kamar Mandi Dalam</div>
+                  </div>
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 11.67px; height: 2.23px; left: 1.17px; top: 2.92px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 8.17px; height: 1.67px; left: 2.92px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.08px; height: 0.83px; left: 4.96px; top: 8.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">WiFi</div>
+                  </div>
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #F54900; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">+4</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; padding-top: 8px; justify-content: space-between; align-items: flex-end; display: inline-flex">
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div><span style="color: #F54900; font-size: 18px; font-family: IBM Plex Mono; font-weight: 700; line-height: 28px; word-wrap: break-word">Rp 1.350.000</span><span style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 500; line-height: 16px; word-wrap: break-word"> /bulan</span></div>
+                  </div>
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">2 kamar tersedia</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="align-self: stretch; align-self: stretch; background: white; box-shadow: 0px 1px 2px -1px rgba(0, 0, 0, 0.10), 0px 1px 3px rgba(0, 0, 0, 0.10); overflow: hidden; border-radius: 21.60px; outline: 0.67px #E2E8F0 solid; outline-offset: -0.67px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+              <div style="align-self: stretch; height: 291px; position: relative; background: #F1F5F9; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <img style="align-self: stretch; height: 291px; position: relative" src="https://placehold.co/388x291" />
+                <div style="width: 62.59px; height: 20px; padding-left: 8px; padding-right: 8px; padding-top: 2px; padding-bottom: 2px; left: 12px; top: 12px; position: absolute; background: #EDE9FE; overflow: hidden; border-radius: 31.20px; justify-content: center; align-items: center; gap: 4px; display: inline-flex">
+                  <div style="color: #7008E7; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Campur</div>
+                </div>
+              </div>
+              <div style="align-self: stretch; flex: 1 1 0; padding: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: flex">
+                <div style="width: 356px; height: 24px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #0F172B; font-size: 16px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 24px; word-wrap: break-word">Kost Witana Harja Family</div>
+                </div>
+                <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 6px; display: inline-flex">
+                  <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                    <div style="width: 9.33px; height: 11.67px; left: 2.33px; top: 1.17px; position: absolute; outline: 1.17px #F54900 solid; outline-offset: -0.58px"></div>
+                    <div style="width: 3.50px; height: 3.50px; left: 5.25px; top: 4.08px; position: absolute; outline: 1.17px #F54900 solid; outline-offset: -0.58px"></div>
+                  </div>
+                  <div style="width: 229.01px; height: 16px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">UNPAM Witana · 1,2 km (5 mnt kendaraan)</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 12px; display: inline-flex">
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 2.33px; height: 1.46px; left: 3.50px; top: 10.21px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 2.33px; height: 1.46px; left: 3.50px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 2.33px; height: 1.46px; left: 8.17px; top: 10.21px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 2.33px; height: 1.46px; left: 8.17px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.08px; height: 3.50px; left: 5.83px; top: 8.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 1.75px; height: 5.25px; left: 8.17px; top: 1.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.67px; height: 1.75px; left: 1.17px; top: 5.25px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 0.88px; height: 2.33px; left: 10.79px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.67px; height: 1.75px; left: 8.17px; top: 7px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 0.88px; height: 2.33px; left: 2.33px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 1.75px; height: 5.25px; left: 4.08px; top: 7px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.08px; height: 3.50px; left: 4.08px; top: 1.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">AC</div>
+                  </div>
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 1.17px; height: 1.17px; left: 4.67px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 9.33px; height: 9.34px; left: 2.33px; top: 1.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Kamar Mandi Dalam</div>
+                  </div>
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 11.67px; height: 2.23px; left: 1.17px; top: 2.92px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 8.17px; height: 1.67px; left: 2.92px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.08px; height: 0.83px; left: 4.96px; top: 8.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">WiFi</div>
+                  </div>
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #F54900; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">+5</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; padding-top: 8px; justify-content: space-between; align-items: flex-end; display: inline-flex">
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div><span style="color: #F54900; font-size: 18px; font-family: IBM Plex Mono; font-weight: 700; line-height: 28px; word-wrap: break-word">Rp 1.250.000</span><span style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 500; line-height: 16px; word-wrap: break-word"> /bulan</span></div>
+                  </div>
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">4 kamar tersedia</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="align-self: stretch; align-self: stretch; background: white; box-shadow: 0px 1px 2px -1px rgba(0, 0, 0, 0.10), 0px 1px 3px rgba(0, 0, 0, 0.10); overflow: hidden; border-radius: 21.60px; outline: 0.67px #E2E8F0 solid; outline-offset: -0.67px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+              <div style="align-self: stretch; height: 291px; position: relative; background: #F1F5F9; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <img style="align-self: stretch; height: 291px; position: relative" src="https://placehold.co/388x291" />
+                <div style="width: 46.93px; height: 20px; padding-left: 8px; padding-right: 8px; padding-top: 2px; padding-bottom: 2px; left: 12px; top: 12px; position: absolute; background: #DFF2FE; overflow: hidden; border-radius: 31.20px; justify-content: center; align-items: center; gap: 4px; display: inline-flex">
+                  <div style="color: #0069A8; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Putra</div>
+                </div>
+              </div>
+              <div style="align-self: stretch; flex: 1 1 0; padding: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: flex">
+                <div style="width: 356px; height: 24px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #0F172B; font-size: 16px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 24px; word-wrap: break-word">Kost Muncul Indah Putra</div>
+                </div>
+                <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 6px; display: inline-flex">
+                  <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                    <div style="width: 9.33px; height: 11.67px; left: 2.33px; top: 1.17px; position: absolute; outline: 1.17px #F54900 solid; outline-offset: -0.58px"></div>
+                    <div style="width: 3.50px; height: 3.50px; left: 5.25px; top: 4.08px; position: absolute; outline: 1.17px #F54900 solid; outline-offset: -0.58px"></div>
+                  </div>
+                  <div style="width: 222.56px; height: 16px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">UNPAM Viktor · 900 m (10 mnt jalan kaki)</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 12px; display: inline-flex">
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 11.67px; height: 2.23px; left: 1.17px; top: 2.92px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 8.17px; height: 1.67px; left: 2.92px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.08px; height: 0.83px; left: 4.96px; top: 8.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">WiFi</div>
+                  </div>
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 11.67px; height: 5.83px; left: 1.17px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 9.33px; height: 3.50px; left: 2.33px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Kasur</div>
+                  </div>
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 10.50px; height: 11.66px; left: 1.75px; top: 1.17px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 10.16px; height: 2.92px; left: 1.92px; top: 4.08px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 5.25px; height: 3px; left: 4.38px; top: 2.49px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Lemari</div>
+                  </div>
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #F54900; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">+3</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; padding-top: 8px; justify-content: space-between; align-items: flex-end; display: inline-flex">
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div><span style="color: #F54900; font-size: 18px; font-family: IBM Plex Mono; font-weight: 700; line-height: 28px; word-wrap: break-word">Rp 700.000</span><span style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 500; line-height: 16px; word-wrap: break-word"> /bulan</span></div>
+                  </div>
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">5 kamar tersedia</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="align-self: stretch; align-self: stretch; background: white; box-shadow: 0px 1px 2px -1px rgba(0, 0, 0, 0.10), 0px 1px 3px rgba(0, 0, 0, 0.10); overflow: hidden; border-radius: 21.60px; outline: 0.67px #E2E8F0 solid; outline-offset: -0.67px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+              <div style="align-self: stretch; height: 291px; position: relative; background: #F1F5F9; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <img style="align-self: stretch; height: 291px; position: relative" src="https://placehold.co/388x291" />
+                <div style="width: 42.94px; height: 20px; padding-left: 8px; padding-right: 8px; padding-top: 2px; padding-bottom: 2px; left: 12px; top: 12px; position: absolute; background: #FFE4E6; overflow: hidden; border-radius: 31.20px; justify-content: center; align-items: center; gap: 4px; display: inline-flex">
+                  <div style="color: #C70036; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Putri</div>
+                </div>
+                <div style="width: 87.22px; height: 20px; padding-left: 8px; padding-right: 8px; padding-top: 2px; padding-bottom: 2px; left: 288.78px; top: 12px; position: absolute; opacity: 0.59; background: #F54900; overflow: hidden; border-radius: 31.20px; justify-content: center; align-items: center; gap: 4px; display: inline-flex">
+                  <div style="color: white; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Sisa 2 kamar</div>
+                </div>
+              </div>
+              <div style="align-self: stretch; flex: 1 1 0; padding: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: flex">
+                <div style="width: 356px; height: 24px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #0F172B; font-size: 16px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 24px; word-wrap: break-word">Kost Green House Pajajaran</div>
+                </div>
+                <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 6px; display: inline-flex">
+                  <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                    <div style="width: 9.33px; height: 11.67px; left: 2.33px; top: 1.17px; position: absolute; outline: 1.17px #F54900 solid; outline-offset: -0.58px"></div>
+                    <div style="width: 3.50px; height: 3.50px; left: 5.25px; top: 4.08px; position: absolute; outline: 1.17px #F54900 solid; outline-offset: -0.58px"></div>
+                  </div>
+                  <div style="width: 184.67px; height: 16px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">UNPAM Pusat · 600 m ke kampus</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 12px; display: inline-flex">
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 2.33px; height: 1.46px; left: 3.50px; top: 10.21px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 2.33px; height: 1.46px; left: 3.50px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 2.33px; height: 1.46px; left: 8.17px; top: 10.21px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 2.33px; height: 1.46px; left: 8.17px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.08px; height: 3.50px; left: 5.83px; top: 8.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 1.75px; height: 5.25px; left: 8.17px; top: 1.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.67px; height: 1.75px; left: 1.17px; top: 5.25px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 0.88px; height: 2.33px; left: 10.79px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.67px; height: 1.75px; left: 8.17px; top: 7px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 0.88px; height: 2.33px; left: 2.33px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 1.75px; height: 5.25px; left: 4.08px; top: 7px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.08px; height: 3.50px; left: 4.08px; top: 1.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">AC</div>
+                  </div>
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 1.17px; height: 1.17px; left: 4.67px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 9.33px; height: 9.34px; left: 2.33px; top: 1.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Kamar Mandi Dalam</div>
+                  </div>
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 11.67px; height: 5.83px; left: 1.17px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 9.33px; height: 3.50px; left: 2.33px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Kasur</div>
+                  </div>
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #F54900; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">+4</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; padding-top: 8px; justify-content: space-between; align-items: flex-end; display: inline-flex">
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div><span style="color: #F54900; font-size: 18px; font-family: IBM Plex Mono; font-weight: 700; line-height: 28px; word-wrap: break-word">Rp 1.100.000</span><span style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 500; line-height: 16px; word-wrap: break-word"> /bulan</span></div>
+                  </div>
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">2 kamar tersedia</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="align-self: stretch; align-self: stretch; background: white; box-shadow: 0px 1px 2px -1px rgba(0, 0, 0, 0.10), 0px 1px 3px rgba(0, 0, 0, 0.10); overflow: hidden; border-radius: 21.60px; outline: 0.67px #E2E8F0 solid; outline-offset: -0.67px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+              <div style="align-self: stretch; height: 291px; position: relative; background: #F1F5F9; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <img style="align-self: stretch; height: 291px; position: relative" src="https://placehold.co/388x291" />
+                <div style="width: 62.59px; height: 20px; padding-left: 8px; padding-right: 8px; padding-top: 2px; padding-bottom: 2px; left: 12px; top: 12px; position: absolute; background: #EDE9FE; overflow: hidden; border-radius: 31.20px; justify-content: center; align-items: center; gap: 4px; display: inline-flex">
+                  <div style="color: #7008E7; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Campur</div>
+                </div>
+                <div style="width: 84.75px; height: 20px; padding-left: 8px; padding-right: 8px; padding-top: 2px; padding-bottom: 2px; left: 291.25px; top: 12px; position: absolute; opacity: 0.59; background: #F54900; overflow: hidden; border-radius: 31.20px; justify-content: center; align-items: center; gap: 4px; display: inline-flex">
+                  <div style="color: white; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Sisa 1 kamar</div>
+                </div>
+              </div>
+              <div style="align-self: stretch; flex: 1 1 0; padding: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: flex">
+                <div style="width: 356px; height: 24px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #0F172B; font-size: 16px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 24px; word-wrap: break-word">Kost Paviliun Grand Viktor</div>
+                </div>
+                <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 6px; display: inline-flex">
+                  <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                    <div style="width: 9.33px; height: 11.67px; left: 2.33px; top: 1.17px; position: absolute; outline: 1.17px #F54900 solid; outline-offset: -0.58px"></div>
+                    <div style="width: 3.50px; height: 3.50px; left: 5.25px; top: 4.08px; position: absolute; outline: 1.17px #F54900 solid; outline-offset: -0.58px"></div>
+                  </div>
+                  <div style="width: 192.63px; height: 16px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">UNPAM Viktor · 350 m dari kampus</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 12px; display: inline-flex">
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 2.33px; height: 1.46px; left: 3.50px; top: 10.21px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 2.33px; height: 1.46px; left: 3.50px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 2.33px; height: 1.46px; left: 8.17px; top: 10.21px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 2.33px; height: 1.46px; left: 8.17px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.08px; height: 3.50px; left: 5.83px; top: 8.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 1.75px; height: 5.25px; left: 8.17px; top: 1.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.67px; height: 1.75px; left: 1.17px; top: 5.25px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 0.88px; height: 2.33px; left: 10.79px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.67px; height: 1.75px; left: 8.17px; top: 7px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 0.88px; height: 2.33px; left: 2.33px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 1.75px; height: 5.25px; left: 4.08px; top: 7px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.08px; height: 3.50px; left: 4.08px; top: 1.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">AC</div>
+                  </div>
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 5.83px; height: 2.92px; left: 4.08px; top: 1.17px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 11.67px; height: 8.75px; left: 1.17px; top: 4.08px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">TV</div>
+                  </div>
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 8.17px; height: 11.08px; left: 2.92px; top: 1.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Water Heater</div>
+                  </div>
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #F54900; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">+5</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; padding-top: 8px; justify-content: space-between; align-items: flex-end; display: inline-flex">
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div><span style="color: #F54900; font-size: 18px; font-family: IBM Plex Mono; font-weight: 700; line-height: 28px; word-wrap: break-word">Rp 1.800.000</span><span style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 500; line-height: 16px; word-wrap: break-word"> /bulan</span></div>
+                  </div>
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">1 kamar tersedia</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="align-self: stretch; align-self: stretch; background: white; box-shadow: 0px 1px 2px -1px rgba(0, 0, 0, 0.10), 0px 1px 3px rgba(0, 0, 0, 0.10); overflow: hidden; border-radius: 21.60px; outline: 0.67px #E2E8F0 solid; outline-offset: -0.67px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+              <div style="align-self: stretch; height: 291px; position: relative; background: #F1F5F9; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <img style="align-self: stretch; height: 291px; position: relative" src="https://placehold.co/388x291" />
+                <div style="width: 46.93px; height: 20px; padding-left: 8px; padding-right: 8px; padding-top: 2px; padding-bottom: 2px; left: 12px; top: 12px; position: absolute; background: #DFF2FE; overflow: hidden; border-radius: 31.20px; justify-content: center; align-items: center; gap: 4px; display: inline-flex">
+                  <div style="color: #0069A8; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Putra</div>
+                </div>
+              </div>
+              <div style="align-self: stretch; flex: 1 1 0; padding: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: flex">
+                <div style="width: 356px; height: 24px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #0F172B; font-size: 16px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 24px; word-wrap: break-word">Kost Putra Surya Pamulang Permai</div>
+                </div>
+                <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 6px; display: inline-flex">
+                  <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                    <div style="width: 9.33px; height: 11.67px; left: 2.33px; top: 1.17px; position: absolute; outline: 1.17px #F54900 solid; outline-offset: -0.58px"></div>
+                    <div style="width: 3.50px; height: 3.50px; left: 5.25px; top: 4.08px; position: absolute; outline: 1.17px #F54900 solid; outline-offset: -0.58px"></div>
+                  </div>
+                  <div style="width: 266.79px; height: 16px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">UNPAM Pusat · 500 m ke gedung utama UNPAM</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 12px; display: inline-flex">
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 11.67px; height: 2.23px; left: 1.17px; top: 2.92px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 8.17px; height: 1.67px; left: 2.92px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 4.08px; height: 0.83px; left: 4.96px; top: 8.75px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">WiFi</div>
+                  </div>
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 11.67px; height: 5.83px; left: 1.17px; top: 5.83px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 9.33px; height: 3.50px; left: 2.33px; top: 2.33px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Kasur</div>
+                  </div>
+                  <div style="justify-content: flex-start; align-items: center; gap: 4px; display: flex">
+                    <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                      <div style="width: 10.50px; height: 11.66px; left: 1.75px; top: 1.17px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 10.16px; height: 2.92px; left: 1.92px; top: 4.08px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                      <div style="width: 5.25px; height: 3px; left: 4.38px; top: 2.49px; position: absolute; outline: 1.17px #90A1B9 solid; outline-offset: -0.58px"></div>
+                    </div>
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Lemari</div>
+                  </div>
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #F54900; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">+3</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; padding-top: 8px; justify-content: space-between; align-items: flex-end; display: inline-flex">
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div><span style="color: #F54900; font-size: 18px; font-family: IBM Plex Mono; font-weight: 700; line-height: 28px; word-wrap: break-word">Rp 850.000</span><span style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 500; line-height: 16px; word-wrap: break-word"> /bulan</span></div>
+                  </div>
+                  <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">6 kamar tersedia</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="align-self: stretch; padding-top: 64px; padding-bottom: 64px; background: white; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+        <div style="width: 100%; max-width: 1280px; padding-left: 32px; padding-right: 32px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+          <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+            <div style="color: #F54900; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 700; text-transform: uppercase; line-height: 16px; letter-spacing: 2.16px; word-wrap: break-word">Lokasi strategis</div>
+          </div>
+          <div style="width: 1216px; height: 44px; padding-top: 8px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+            <div style="color: #0F172B; font-size: 30px; font-family: Plus Jakarta Sans; font-weight: 800; line-height: 36px; word-wrap: break-word">Pilih Wilayah Kampus Anda</div>
+          </div>
+          <div style="align-self: stretch; padding-top: 32px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+            <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+              <div style="align-self: stretch; align-self: stretch; padding: 24px; background: white; border-radius: 21.60px; outline: 0.67px #E2E8F0 solid; outline-offset: -0.67px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                <div style="width: 44px; height: 44px; background: #FFF7ED; border-radius: 16.80px; justify-content: center; align-items: center; display: inline-flex">
+                  <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                    <div style="width: 3.33px; height: 4.17px; left: 8.33px; top: 13.33px; position: absolute; outline: 1.67px #F54900 solid; outline-offset: -0.83px"></div>
+                    <div style="width: 13.33px; height: 3.33px; left: 3.33px; top: 1.67px; position: absolute; outline: 1.67px #F54900 solid; outline-offset: -0.83px"></div>
+                    <div style="width: 16.67px; height: 8.33px; left: 1.67px; top: 9.17px; position: absolute; outline: 1.67px #F54900 solid; outline-offset: -0.83px"></div>
+                    <div style="width: 3.33px; height: 3.33px; left: 8.33px; top: 5.83px; position: absolute; outline: 1.67px #F54900 solid; outline-offset: -0.83px"></div>
+                  </div>
+                </div>
+                <div style="width: 340px; height: 44px; padding-top: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #0F172B; font-size: 18px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 28px; word-wrap: break-word">UNPAM Viktor</div>
+                </div>
+                <div style="width: 340px; height: 20px; padding-top: 4px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Kampus 2 Viktor</div>
+                </div>
+                <div style="width: 340px; height: 32px; padding-top: 12px; justify-content: flex-start; align-items: flex-start; gap: 6px; display: inline-flex">
+                  <div style="padding-top: 2px; justify-content: flex-start; align-items: flex-start; display: flex">
+                    <div style="width: 6px; height: 6px; position: relative; background: #F54900; border-radius: 22369600px"></div>
+                  </div>
+                  <div style="color: #45556C; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 20px; word-wrap: break-word">Jl. Raya Puspitek No. 46, Buaran, Pamulang</div>
+                </div>
+                <div style="width: 340px; height: 40px; padding-top: 16px; justify-content: flex-start; align-items: flex-start; gap: 6px; display: inline-flex">
+                  <div style="padding-left: 10px; padding-right: 10px; padding-top: 4px; padding-bottom: 4px; background: #F1F5F9; border-radius: 22369600px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Gang Viktor</div>
+                  </div>
+                  <div style="padding-left: 10px; padding-right: 10px; padding-top: 4px; padding-bottom: 4px; background: #F1F5F9; border-radius: 22369600px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Puspitek</div>
+                  </div>
+                  <div style="padding-left: 10px; padding-right: 10px; padding-top: 4px; padding-bottom: 4px; background: #F1F5F9; border-radius: 22369600px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Muncul</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; height: 36.67px; position: relative">
+                  <div style="height: 20px; left: 0px; top: 16px; position: absolute; justify-content: flex-start; align-items: center; gap: 4px; display: inline-flex">
+                    <div style="color: #F54900; font-size: 14px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 20px; word-wrap: break-word">Lihat kost di sekitar</div>
+                    <div style="width: 16px; height: 16px; position: relative; overflow: hidden">
+                      <div style="width: 4.67px; height: 9.33px; left: 8px; top: 3.33px; position: absolute; outline: 1.33px #F54900 solid; outline-offset: -0.67px"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div style="align-self: stretch; align-self: stretch; padding: 24px; background: white; border-radius: 21.60px; outline: 0.67px #E2E8F0 solid; outline-offset: -0.67px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                <div style="width: 44px; height: 44px; background: #FFF7ED; border-radius: 16.80px; justify-content: center; align-items: center; display: inline-flex">
+                  <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                    <div style="width: 3.33px; height: 4.17px; left: 8.33px; top: 13.33px; position: absolute; outline: 1.67px #F54900 solid; outline-offset: -0.83px"></div>
+                    <div style="width: 13.33px; height: 3.33px; left: 3.33px; top: 1.67px; position: absolute; outline: 1.67px #F54900 solid; outline-offset: -0.83px"></div>
+                    <div style="width: 16.67px; height: 8.33px; left: 1.67px; top: 9.17px; position: absolute; outline: 1.67px #F54900 solid; outline-offset: -0.83px"></div>
+                    <div style="width: 3.33px; height: 3.33px; left: 8.33px; top: 5.83px; position: absolute; outline: 1.67px #F54900 solid; outline-offset: -0.83px"></div>
+                  </div>
+                </div>
+                <div style="width: 340px; height: 44px; padding-top: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #0F172B; font-size: 18px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 28px; word-wrap: break-word">UNPAM Witana</div>
+                </div>
+                <div style="width: 340px; height: 20px; padding-top: 4px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Kampus 3 Witana Harja</div>
+                </div>
+                <div style="width: 340px; height: 32px; padding-top: 12px; justify-content: flex-start; align-items: flex-start; gap: 6px; display: inline-flex">
+                  <div style="padding-top: 2px; justify-content: flex-start; align-items: flex-start; display: flex">
+                    <div style="width: 6px; height: 6px; position: relative; background: #F54900; border-radius: 22369600px"></div>
+                  </div>
+                  <div style="color: #45556C; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 20px; word-wrap: break-word">Jl. Witana Harja, Pamulang Timur</div>
+                </div>
+                <div style="width: 340px; height: 40px; padding-top: 16px; justify-content: flex-start; align-items: flex-start; gap: 6px; display: inline-flex">
+                  <div style="padding-left: 10px; padding-right: 10px; padding-top: 4px; padding-bottom: 4px; background: #F1F5F9; border-radius: 22369600px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Witana Harja</div>
+                  </div>
+                  <div style="padding-left: 10px; padding-right: 10px; padding-top: 4px; padding-bottom: 4px; background: #F1F5F9; border-radius: 22369600px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Pacuan Kuda</div>
+                  </div>
+                  <div style="padding-left: 10px; padding-right: 10px; padding-top: 4px; padding-bottom: 4px; background: #F1F5F9; border-radius: 22369600px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Benda Baru</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; height: 36.67px; position: relative">
+                  <div style="height: 20px; left: 0px; top: 16px; position: absolute; justify-content: flex-start; align-items: center; gap: 4px; display: inline-flex">
+                    <div style="color: #F54900; font-size: 14px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 20px; word-wrap: break-word">Lihat kost di sekitar</div>
+                    <div style="width: 16px; height: 16px; position: relative; overflow: hidden">
+                      <div style="width: 4.67px; height: 9.33px; left: 8px; top: 3.33px; position: absolute; outline: 1.33px #F54900 solid; outline-offset: -0.67px"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div style="align-self: stretch; align-self: stretch; padding: 24px; background: white; border-radius: 21.60px; outline: 0.67px #E2E8F0 solid; outline-offset: -0.67px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                <div style="width: 44px; height: 44px; background: #FFF7ED; border-radius: 16.80px; justify-content: center; align-items: center; display: inline-flex">
+                  <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                    <div style="width: 3.33px; height: 4.17px; left: 8.33px; top: 13.33px; position: absolute; outline: 1.67px #F54900 solid; outline-offset: -0.83px"></div>
+                    <div style="width: 13.33px; height: 3.33px; left: 3.33px; top: 1.67px; position: absolute; outline: 1.67px #F54900 solid; outline-offset: -0.83px"></div>
+                    <div style="width: 16.67px; height: 8.33px; left: 1.67px; top: 9.17px; position: absolute; outline: 1.67px #F54900 solid; outline-offset: -0.83px"></div>
+                    <div style="width: 3.33px; height: 3.33px; left: 8.33px; top: 5.83px; position: absolute; outline: 1.67px #F54900 solid; outline-offset: -0.83px"></div>
+                  </div>
+                </div>
+                <div style="width: 340px; height: 44px; padding-top: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #0F172B; font-size: 18px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 28px; word-wrap: break-word">UNPAM Pusat</div>
+                </div>
+                <div style="width: 340px; height: 20px; padding-top: 4px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Kampus 1 Surya Kencana</div>
+                </div>
+                <div style="width: 340px; height: 32px; padding-top: 12px; justify-content: flex-start; align-items: flex-start; gap: 6px; display: inline-flex">
+                  <div style="padding-top: 2px; justify-content: flex-start; align-items: flex-start; display: flex">
+                    <div style="width: 6px; height: 6px; position: relative; background: #F54900; border-radius: 22369600px"></div>
+                  </div>
+                  <div style="color: #45556C; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 20px; word-wrap: break-word">Jl. Surya Kencana No. 1, Pamulang Barat</div>
+                </div>
+                <div style="width: 340px; height: 40px; padding-top: 16px; justify-content: flex-start; align-items: flex-start; gap: 6px; display: inline-flex">
+                  <div style="padding-left: 10px; padding-right: 10px; padding-top: 4px; padding-bottom: 4px; background: #F1F5F9; border-radius: 22369600px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Surya Kencana</div>
+                  </div>
+                  <div style="padding-left: 10px; padding-right: 10px; padding-top: 4px; padding-bottom: 4px; background: #F1F5F9; border-radius: 22369600px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Pajajaran</div>
+                  </div>
+                  <div style="padding-left: 10px; padding-right: 10px; padding-top: 4px; padding-bottom: 4px; background: #F1F5F9; border-radius: 22369600px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                    <div style="color: #45556C; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Siliwangi</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; height: 36.67px; position: relative">
+                  <div style="height: 20px; left: 0px; top: 16px; position: absolute; justify-content: flex-start; align-items: center; gap: 4px; display: inline-flex">
+                    <div style="color: #F54900; font-size: 14px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 20px; word-wrap: break-word">Lihat kost di sekitar</div>
+                    <div style="width: 16px; height: 16px; position: relative; overflow: hidden">
+                      <div style="width: 4.67px; height: 9.33px; left: 8px; top: 3.33px; position: absolute; outline: 1.33px #F54900 solid; outline-offset: -0.67px"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="width: 100%; max-width: 1280px; padding-left: 32px; padding-right: 32px; padding-top: 64px; padding-bottom: 64px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+        <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+          <div style="color: #F54900; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 700; text-transform: uppercase; line-height: 16px; letter-spacing: 2.16px; word-wrap: break-word">Cara kerja</div>
+        </div>
+        <div style="width: 1216px; height: 44px; padding-top: 8px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+          <div style="color: #0F172B; font-size: 30px; font-family: Plus Jakarta Sans; font-weight: 800; line-height: 36px; word-wrap: break-word">Tiga Langkah Menuju Kamar Baru</div>
+        </div>
+        <div style="align-self: stretch; padding-top: 32px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+          <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="align-self: stretch; align-self: stretch; padding: 24px; position: relative; background: white; border-radius: 21.60px; outline: 0.67px #E2E8F0 solid; outline-offset: -0.67px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+              <div style="width: 44px; height: 44px; background: #020618; border-radius: 16.80px; justify-content: center; align-items: center; display: inline-flex">
+                <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                  <div style="width: 5px; height: 3.33px; left: 6.67px; top: 7.50px; position: absolute; outline: 1.67px #FF6900 solid; outline-offset: -0.83px"></div>
+                  <div style="width: 13.33px; height: 13.33px; left: 2.50px; top: 2.50px; position: absolute; outline: 1.67px #FF6900 solid; outline-offset: -0.83px"></div>
+                  <div style="width: 3.58px; height: 3.58px; left: 13.92px; top: 13.92px; position: absolute; outline: 1.67px #FF6900 solid; outline-offset: -0.83px"></div>
+                </div>
+              </div>
+              <div style="width: 340px; height: 40px; padding-top: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <div style="color: #0F172B; font-size: 16px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 24px; word-wrap: break-word">Cari & filter</div>
+              </div>
+              <div style="align-self: stretch; padding-top: 8px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <div style="width: 340px; color: #45556C; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 22.75px; word-wrap: break-word">Saring kost berdasarkan kampus UNPAM, harga, tipe, dan fasilitas yang Anda butuhkan.</div>
+              </div>
+              <div style="left: 347.06px; top: 20.67px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <div style="color: #F1F5F9; font-size: 36px; font-family: IBM Plex Mono; font-weight: 700; line-height: 40px; word-wrap: break-word">1</div>
+              </div>
+            </div>
+            <div style="align-self: stretch; align-self: stretch; padding: 24px; position: relative; background: white; border-radius: 21.60px; outline: 0.67px #E2E8F0 solid; outline-offset: -0.67px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+              <div style="width: 44px; height: 44px; background: #020618; border-radius: 16.80px; justify-content: center; align-items: center; display: inline-flex">
+                <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                  <div style="width: 6.67px; height: 3.33px; left: 6.67px; top: 1.67px; position: absolute; outline: 1.67px #FF6900 solid; outline-offset: -0.83px"></div>
+                  <div style="width: 13.33px; height: 15px; left: 3.33px; top: 3.33px; position: absolute; outline: 1.67px #FF6900 solid; outline-offset: -0.83px"></div>
+                </div>
+              </div>
+              <div style="width: 340px; height: 40px; padding-top: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <div style="color: #0F172B; font-size: 16px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 24px; word-wrap: break-word">Ajukan sewa</div>
+              </div>
+              <div style="align-self: stretch; padding-top: 8px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <div style="width: 340px; color: #45556C; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 22.75px; word-wrap: break-word">Kirim pengajuan langsung ke pemilik — isi tanggal mulai, durasi, dan pesan Anda.</div>
+              </div>
+              <div style="left: 347.06px; top: 20.67px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <div style="color: #F1F5F9; font-size: 36px; font-family: IBM Plex Mono; font-weight: 700; line-height: 40px; word-wrap: break-word">2</div>
+              </div>
+            </div>
+            <div style="align-self: stretch; align-self: stretch; padding: 24px; position: relative; background: white; border-radius: 21.60px; outline: 0.67px #E2E8F0 solid; outline-offset: -0.67px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+              <div style="width: 44px; height: 44px; background: #020618; border-radius: 16.80px; justify-content: center; align-items: center; display: inline-flex">
+                <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                  <div style="width: 15px; height: 15px; left: 2.50px; top: 3.33px; position: absolute; outline: 1.67px #FF6900 solid; outline-offset: -0.83px"></div>
+                  <div style="width: 5px; height: 3.33px; left: 13.33px; top: 15px; position: absolute; outline: 1.67px #FF6900 solid; outline-offset: -0.83px"></div>
+                </div>
+              </div>
+              <div style="width: 340px; height: 40px; padding-top: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <div style="color: #0F172B; font-size: 16px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 24px; word-wrap: break-word">Konfirmasi & huni</div>
+              </div>
+              <div style="align-self: stretch; padding-top: 8px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <div style="width: 340px; color: #45556C; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 22.75px; word-wrap: break-word">Pemilik menyetujui pengajuan, jadwalkan survey, lalu pindahkan barang Anda!</div>
+              </div>
+              <div style="left: 347.06px; top: 20.67px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <div style="color: #F1F5F9; font-size: 36px; font-family: IBM Plex Mono; font-weight: 700; line-height: 40px; word-wrap: break-word">3</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="width: 100%; max-width: 1280px; padding-bottom: 64px; padding-left: 32px; padding-right: 32px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+        <div style="align-self: stretch; height: 213.50px; position: relative; background: #020618; overflow: hidden; border-radius: 26.40px">
+          <div style="width: 288px; height: 288px; left: 1008px; top: -80px; position: absolute; background: rgba(245, 73, 0, 0.25); box-shadow: 128px 128px 128px; border-radius: 22369600px; filter: blur(64px)"></div>
+          <div style="width: 1120px; left: 48px; top: 48px; position: absolute; justify-content: space-between; align-items: center; display: inline-flex">
+            <div style="width: 512px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+              <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <div style="color: #FF6900; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 700; text-transform: uppercase; line-height: 16px; letter-spacing: 2.16px; word-wrap: break-word">Untuk pemilik kost</div>
+              </div>
+              <div style="width: 512px; height: 44px; padding-top: 8px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <div style="color: white; font-size: 30px; font-family: Plus Jakarta Sans; font-weight: 800; line-height: 36px; word-wrap: break-word">Punya kost di sekitar UNPAM?</div>
+              </div>
+              <div style="width: 512px; max-width: 512px; padding-top: 12px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <div style="width: 512px; color: #CAD5E2; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 22.75px; word-wrap: break-word">Pasang listing Anda di KostHub dan terima pengajuan sewa dari mahasiswa — lengkap dengan dashboard ketersediaan kamar.</div>
+              </div>
+            </div>
+            <div style="width: 190.40px; height: 48px; position: relative">
+              <div style="padding-left: 24px; padding-right: 24px; padding-top: 14px; padding-bottom: 14px; left: 0px; top: 0px; position: absolute; background: #F54900; box-shadow: 0px 4px 6px -4px rgba(245, 73, 0, 0.30), 0px 10px 15px -3px rgba(245, 73, 0, 0.30); border-radius: 16.80px; justify-content: flex-start; align-items: center; gap: 8px; display: inline-flex">
+                <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                  <div style="width: 13.33px; height: 16.67px; left: 3.33px; top: 1.67px; position: absolute; outline: 1.67px white solid; outline-offset: -0.83px"></div>
+                  <div style="width: 5px; height: 3.33px; left: 7.50px; top: 8.33px; position: absolute; outline: 1.67px white solid; outline-offset: -0.83px"></div>
+                </div>
+                <div style="color: white; font-size: 14px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 20px; word-wrap: break-word">Mulai Kelola Kost</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="width: 1280px; height: 721.08px; left: 0px; top: 0px; position: absolute; background: #020618; overflow: hidden">
+        <div style="width: 384px; height: 384px; left: 1024px; top: -128px; position: absolute; background: rgba(245, 73, 0, 0.30); box-shadow: 128px 128px 128px; border-radius: 22369600px; filter: blur(64px)"></div>
+        <div style="width: 384px; height: 384px; left: 320px; top: 497.08px; position: absolute; background: rgba(255, 105, 0, 0.15); box-shadow: 128px 128px 128px; border-radius: 22369600px; filter: blur(64px)"></div>
+        <div style="max-width: 1280px; padding-left: 32px; padding-right: 32px; padding-top: 96px; padding-bottom: 96px; left: 0px; top: 0px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+          <div style="align-self: stretch; height: 529.08px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="align-self: stretch; height: 28px; position: relative">
+              <div style="padding-left: 16px; padding-right: 16px; padding-top: 6px; padding-bottom: 6px; left: 0px; top: 0px; position: absolute; background: #F54900; border-radius: 22369600px; justify-content: flex-start; align-items: center; gap: 8px; display: inline-flex">
+                <div style="width: 14px; height: 14px; position: relative; overflow: hidden">
+                  <div style="width: 11.67px; height: 11.67px; left: 1.17px; top: 1.17px; position: absolute; outline: 1.17px white solid; outline-offset: -0.58px"></div>
+                  <div style="width: 2.33px; height: 2.33px; left: 1.17px; top: 10.50px; position: absolute; outline: 1.17px white solid; outline-offset: -0.58px"></div>
+                </div>
+                <div style="color: white; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 700; text-transform: uppercase; line-height: 16px; letter-spacing: 1.68px; word-wrap: break-word">Khusus Mahasiswa UNPAM Pamulang</div>
+              </div>
+            </div>
+            <div style="width: 692.67px; padding-top: 24px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="width: 693px"><span style="color: white; font-size: 56px; font-family: Plus Jakarta Sans; font-weight: 800; line-height: 70px; word-wrap: break-word">Cari kost dekat kampus,</span><span style="color: #FF6900; font-size: 56px; font-family: Plus Jakarta Sans; font-weight: 800; line-height: 70px; word-wrap: break-word"> tanpa ribet.</span></div>
+            </div>
+            <div style="padding-top: 20px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="width: 576px; color: #CAD5E2; font-size: 18px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 29.25px; word-wrap: break-word">KostHub menghubungkan pencari kost dengan pemilik kost terverifikasi di sekitar UNPAM Viktor, UNPAM Witana, dan UNPAM Pusat — transparan, tanpa biaya agen.</div>
+            </div>
+            <div style="padding-top: 32px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="width: 672px; max-width: 672px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <div style="padding: 10px; background: white; box-shadow: 0px 25px 50px -12px rgba(0, 0, 0, 0.20); border-radius: 21.60px; justify-content: flex-start; align-items: center; gap: 8px; display: inline-flex">
+                  <div style="flex: 1 1 0; height: 32px; position: relative">
+                    <div style="width: 16px; height: 16px; left: 12px; top: 8px; position: absolute; overflow: hidden">
+                      <div style="width: 2.89px; height: 2.89px; left: 11.11px; top: 11.11px; position: absolute; outline: 1.33px #90A1B9 solid; outline-offset: -0.67px"></div>
+                      <div style="width: 10.67px; height: 10.67px; left: 2px; top: 2px; position: absolute; outline: 1.33px #90A1B9 solid; outline-offset: -0.67px"></div>
+                    </div>
+                    <div style="width: 353.36px; height: 32px; padding-top: 4px; padding-bottom: 4px; padding-left: 36px; padding-right: 10px; left: 0px; top: 0px; position: absolute; overflow: hidden; border-radius: 12px; flex-direction: column; justify-content: center; align-items: flex-start; display: inline-flex">
+                      <div style="align-self: stretch; color: #62748E; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; word-wrap: break-word">Cari nama kost atau alamat, mis. Viktor...</div>
+                    </div>
+                  </div>
+                  <div style="width: 1px; height: 28px; position: relative; background: #E2E8F0"></div>
+                  <div style="width: 192px; height: 32px; padding-top: 8px; padding-bottom: 8px; padding-left: 10px; padding-right: 8px; border-radius: 12px; justify-content: space-between; align-items: center; display: flex">
+                    <div style="width: 152px; height: 20px; overflow: hidden; justify-content: flex-start; align-items: center; gap: 6px; display: flex">
+                      <div style="color: white; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 20px; word-wrap: break-word">Semua Kampus</div>
+                    </div>
+                    <div style="width: 16px; height: 16px; position: relative; overflow: hidden">
+                      <div style="width: 8px; height: 4px; left: 4px; top: 6px; position: absolute; outline: 1.33px #62748E solid; outline-offset: -0.67px"></div>
+                    </div>
+                  </div>
+                  <div style="height: 36px; padding-left: 10px; padding-right: 10px; background: #F54900; border-radius: 12px; outline: 0.67px rgba(0, 0, 0, 0) solid; outline-offset: -0.67px; justify-content: center; align-items: center; gap: 6px; display: flex">
+                    <div style="text-align: center; color: #FAFAFA; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 500; line-height: 20px; word-wrap: break-word">Cari Kost</div>
+                  </div>
+                </div>
+                <div style="align-self: stretch; padding-top: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="align-self: stretch; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+                    <div style="padding-left: 16px; padding-right: 16px; padding-top: 6px; padding-bottom: 6px; background: rgba(255, 255, 255, 0.10); border-radius: 22369600px; outline: 0.67px rgba(255, 255, 255, 0.15) solid; outline-offset: -0.67px; backdrop-filter: blur(8px); flex-direction: column; justify-content: center; align-items: center; display: inline-flex">
+                      <div style="text-align: center; color: #F1F5F9; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Kampus Viktor</div>
+                    </div>
+                    <div style="padding-left: 16px; padding-right: 16px; padding-top: 6px; padding-bottom: 6px; background: rgba(255, 255, 255, 0.10); border-radius: 22369600px; outline: 0.67px rgba(255, 255, 255, 0.15) solid; outline-offset: -0.67px; backdrop-filter: blur(8px); flex-direction: column; justify-content: center; align-items: center; display: inline-flex">
+                      <div style="text-align: center; color: #F1F5F9; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Kampus Witana</div>
+                    </div>
+                    <div style="padding-left: 16px; padding-right: 16px; padding-top: 6px; padding-bottom: 6px; background: rgba(255, 255, 255, 0.10); border-radius: 22369600px; outline: 0.67px rgba(255, 255, 255, 0.15) solid; outline-offset: -0.67px; backdrop-filter: blur(8px); flex-direction: column; justify-content: center; align-items: center; display: inline-flex">
+                      <div style="text-align: center; color: #F1F5F9; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Kampus Pusat</div>
+                    </div>
+                    <div style="padding-left: 16px; padding-right: 16px; padding-top: 6px; padding-bottom: 6px; background: rgba(255, 255, 255, 0.10); border-radius: 22369600px; outline: 0.67px rgba(255, 255, 255, 0.15) solid; outline-offset: -0.67px; backdrop-filter: blur(8px); flex-direction: column; justify-content: center; align-items: center; display: inline-flex">
+                      <div style="text-align: center; color: #F1F5F9; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Kost Putri</div>
+                    </div>
+                    <div style="padding-left: 16px; padding-right: 16px; padding-top: 6px; padding-bottom: 6px; background: rgba(255, 255, 255, 0.10); border-radius: 22369600px; outline: 0.67px rgba(255, 255, 255, 0.15) solid; outline-offset: -0.67px; backdrop-filter: blur(8px); flex-direction: column; justify-content: center; align-items: center; display: inline-flex">
+                      <div style="text-align: center; color: #F1F5F9; font-size: 12px; font-family: Plus Jakarta Sans Variable; font-weight: 400; line-height: 16px; word-wrap: break-word">Di bawah Rp 1 jt</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="width: 692.67px; height: 96px; padding-top: 40px; justify-content: flex-start; align-items: flex-start; gap: 32px; display: inline-flex">
+              <div style="width: 90.25px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #FF6900; font-size: 30px; font-family: IBM Plex Mono; font-weight: 700; line-height: 36px; word-wrap: break-word">8+</div>
+                </div>
+                <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #90A1B9; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 20px; word-wrap: break-word">Kost terkurasi</div>
+                </div>
+              </div>
+              <div style="width: 105.71px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #FF6900; font-size: 30px; font-family: IBM Plex Mono; font-weight: 700; line-height: 36px; word-wrap: break-word">3</div>
+                </div>
+                <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #90A1B9; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 20px; word-wrap: break-word">Kampus UNPAM</div>
+                </div>
+              </div>
+              <div style="width: 72.44px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #FF6900; font-size: 30px; font-family: IBM Plex Mono; font-weight: 700; line-height: 36px; word-wrap: break-word">0</div>
+                </div>
+                <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                  <div style="color: #90A1B9; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 20px; word-wrap: break-word">Biaya agen</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="align-self: stretch; height: 480px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+            <div style="align-self: stretch; height: 480px; position: relative; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="width: 483px; height: 480px; padding: 16px; left: 4.23px; top: -4.18px; position: absolute; transform: rotate(1deg); transform-origin: top left; background: rgba(255, 255, 255, 0.05); box-shadow: 0px 0px 0px 1px rgba(255, 255, 255, 0.10); overflow: hidden; border-radius: 26.40px; backdrop-filter: blur(8px); flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                <img style="align-self: stretch; height: 391.81px; position: relative; border-radius: 21.60px" src="https://placehold.co/458x392" />
+                <div style="align-self: stretch; padding-top: 16px; flex-direction: column; justify-content: flex-start; align-items: center; display: flex">
+                  <div style="align-self: stretch; padding-bottom: 8px; padding-left: 8px; padding-right: 8px; justify-content: flex-start; align-items: center; gap: 12px; display: inline-flex">
+                    <div style="width: 40.69px; height: 40.69px; background: #F54900; border-radius: 22369598px; justify-content: center; align-items: center; display: flex">
+                      <div style="width: 20.35px; height: 20.35px; position: relative; overflow: hidden">
+                        <div style="width: 16.96px; height: 16.95px; left: 1.69px; top: 1.70px; position: absolute; outline: 1.67px white solid; outline-offset: -0.83px"></div>
+                        <div style="width: 5.06px; height: 3.42px; left: 7.64px; top: 8.46px; position: absolute; outline: 1.67px white solid; outline-offset: -0.83px"></div>
+                      </div>
+                    </div>
+                    <div style="width: 180.60px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+                      <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                        <div style="color: white; font-size: 14px; font-family: Plus Jakarta Sans Variable; font-weight: 700; line-height: 20px; word-wrap: break-word">Pemilik terverifikasi</div>
+                      </div>
+                      <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+                        <div style="color: #90A1B9; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">Setiap kost ditinjau tim KostHub</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="width: 1280px; max-width: 1280px; padding-left: 32px; padding-right: 32px; padding-top: 48px; padding-bottom: 48px; background: #020618; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+      <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+        <div style="align-self: stretch; align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+          <div style="align-self: stretch; justify-content: flex-start; align-items: center; gap: 10px; display: inline-flex">
+            <div style="width: 36px; height: 36px; background: #F54900; border-radius: 16.80px; justify-content: center; align-items: center; display: flex">
+              <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                <div style="width: 3.33px; height: 4.17px; left: 8.33px; top: 13.33px; position: absolute; outline: 1.67px white solid; outline-offset: -0.83px"></div>
+                <div style="width: 16.67px; height: 11.67px; left: 1.67px; top: 5.83px; position: absolute; outline: 1.67px white solid; outline-offset: -0.83px"></div>
+                <div style="width: 10px; height: 15px; left: 5px; top: 2.50px; position: absolute; outline: 1.67px white solid; outline-offset: -0.83px"></div>
+              </div>
+            </div>
+            <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+              <div><span style="color: white; font-size: 20px; font-family: Plus Jakarta Sans; font-weight: 800; line-height: 28px; word-wrap: break-word">Kost</span><span style="color: #FF6900; font-size: 20px; font-family: Plus Jakarta Sans; font-weight: 800; line-height: 28px; word-wrap: break-word">Hub</span></div>
+            </div>
+          </div>
+          <div style="padding-top: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+            <div style="width: 384px; color: #90A1B9; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 22.75px; word-wrap: break-word">Platform cari dan sewa kost eksklusif untuk mahasiswa di sekitar kampus UNPAM Pamulang — transparan, terkurasi, dan tanpa biaya agen.</div>
+          </div>
+        </div>
+        <div style="align-self: stretch; align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+          <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+            <div style="color: #F1F5F9; font-size: 14px; font-family: Plus Jakarta Sans Variable; font-weight: 700; text-transform: uppercase; line-height: 20px; letter-spacing: 1.40px; word-wrap: break-word">Jelajah</div>
+          </div>
+          <div style="width: 274px; height: 96px; padding-top: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+            <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="color: #CAD5E2; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 20px; word-wrap: break-word">Cari Kost</div>
+            </div>
+            <div style="width: 274px; height: 30px; padding-top: 10px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="color: #CAD5E2; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 20px; word-wrap: break-word">Riwayat Sewa</div>
+            </div>
+            <div style="width: 274px; height: 30px; padding-top: 10px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="color: #CAD5E2; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 20px; word-wrap: break-word">Kelola Kost</div>
+            </div>
+          </div>
+        </div>
+        <div style="align-self: stretch; align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+          <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+            <div style="color: #F1F5F9; font-size: 14px; font-family: Plus Jakarta Sans Variable; font-weight: 700; text-transform: uppercase; line-height: 20px; letter-spacing: 1.40px; word-wrap: break-word">Kampus UNPAM</div>
+          </div>
+          <div style="width: 274px; height: 96px; padding-top: 16px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+            <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="color: #CAD5E2; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 20px; word-wrap: break-word">UNPAM Viktor</div>
+            </div>
+            <div style="width: 274px; height: 30px; padding-top: 10px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="color: #CAD5E2; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 20px; word-wrap: break-word">UNPAM Witana</div>
+            </div>
+            <div style="width: 274px; height: 30px; padding-top: 10px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="color: #CAD5E2; font-size: 14px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 20px; word-wrap: break-word">UNPAM Pusat</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="align-self: stretch; padding-top: 40px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+        <div style="align-self: stretch; padding-top: 24px; border-top: 0.67px #1D293D solid; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+          <div style="color: #62748E; font-size: 12px; font-family: Plus Jakarta Sans; font-weight: 400; line-height: 16px; word-wrap: break-word">© 2026 KostHub — Demo project platform kost area UNPAM, Pamulang, Tangerang Selatan.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+        
+    </div>
+
+</body>
+</html>

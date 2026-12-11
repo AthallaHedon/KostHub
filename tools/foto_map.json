@@ -1,0 +1,29 @@
+{
+ "cendana-kost-dekat-unpam-viktor": {
+  "depan": "Cendana_Kost_dekat_Unpam_Viktor__Tampilan_depan_.jpg",
+  "lingkungan": "Cendana_Kost_dekat_Unpam_Viktor__Depan_kamar_.jpg"
+ },
+ "guest-house-kost-akomurasih": {
+  "depan": "Guest_House___Kost_Akomurasih__Tampilan_depan_.jpg"
+ },
+ "astama-kost-pamulang": {
+  "depan": "Kost_Astama__Tampilan_depan_.jpg"
+ },
+ "kost-king-viktor": {
+  "depan": "Kost_King_Viktor__Tampilan_depan_.png",
+  "kamar": "Kost_King_Viktor__Kamar_.jpg"
+ },
+ "kost-putri-kontrakan-h-hasan": {
+  "depan": "KOST_PUTRI___KONTRAKAN_H__HASAN__Tampilan_depan_.jpg"
+ },
+ "kost-putri-witanaharja-pamulang": {
+  "depan": "Kost_Putri_Witanaharja_Pamulang__Tampilan_depan_.jpeg",
+  "kamar": "Kost_Putri_Witanaharja_Pamulang__Kamarr_.jpg",
+  "lingkungan": "Kost_Putri_Witanaharja_Pamulang__Area_kost_.jpg"
+ },
+ "kost-tikungan-pamulang": {
+  "depan": "Kost_Tikungan_Pamulang__Tampilan_depan_.jpg",
+  "kamar": "Kost_Tikungan_Pamulang__Kamar_.jpg",
+  "kamar-mandi": "Kost_Tikungan_Pamulang__Kamar_mandi_.jpg"
+ }
+}

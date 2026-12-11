@@ -1,0 +1,2306 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "nama": "Ratna Wijaya",
+      "email": "pemilik@kosthub.id",
+      "hp": "081234567801",
+      "peranAwal": "pemilik",
+      "peran": "pemilik",
+      "autoPengingat": false,
+      "hash": "3a8bb9d2600193b220d940285a5a3899:21c0c24002563646cf7d16d0975f1720b92940852dffff0cb0a932a55e5ed68e"
+    },
+    {
+      "id": "u2",
+      "nama": "Totno Wijaya",
+      "email": "totno@kosthub.id",
+      "hp": "081234567802",
+      "peranAwal": "pemilik",
+      "peran": "pemilik",
+      "autoPengingat": true,
+      "hash": "754e2db7ca659779c53c1c949e35e326:1408b14152ba6291156d809ce1587e0819d033ce564021e00573dedf07848522"
+    },
+    {
+      "id": "u3",
+      "nama": "Andi Pratama",
+      "email": "pencari@kosthub.id",
+      "hp": "081234567803",
+      "peranAwal": "pencari",
+      "kampus": "Universitas Pamulang",
+      "status": "Mahasiswa",
+      "jurusan": "Teknik Informatika",
+      "semester": "5",
+      "tentang": "Mahasiswa rantau, tidak merokok, biasa pulang sebelum jam 10 malam.",
+      "peran": "pencari",
+      "hash": "8c04bf8d2f08ba1a9235f16a4303e652:477c683e33042c72044e523cf333199b84a82b48ac044c071c17737fa4efe55f"
+    },
+    {
+      "id": "u4",
+      "nama": "Sinta Maharani",
+      "email": "sinta@kosthub.id",
+      "hp": "081234567804",
+      "peranAwal": "pencari",
+      "kampus": "Universitas Pamulang",
+      "status": "Mahasiswa",
+      "jurusan": "Akuntansi",
+      "semester": "3",
+      "tentang": "Suka belajar kelompok, butuh kamar tenang.",
+      "peran": "pencari",
+      "hash": "3d7f1173df0bf329882f38ba506b3961:2341f06598dd6f486a743d4d85b545b587c3a9730169c010ed1740df04051958"
+    },
+    {
+      "id": "u5",
+      "nama": "Dewi Lestari",
+      "email": "dewi@kosthub.id",
+      "hp": "081234567805",
+      "peranAwal": "pemilik",
+      "peran": "pemilik",
+      "hash": "b78c632d1bb72054c1233aab1d4bc27d:169e031cc122d4a31ce0df08083942166ddc24c2056df3afd002261107e911e0"
+    },
+    {
+      "id": "u6",
+      "nama": "Rina Kusuma",
+      "email": "rina@kosthub.id",
+      "hp": "081234567806",
+      "peranAwal": "pencari",
+      "kampus": "Universitas Pamulang",
+      "status": "Mahasiswa",
+      "jurusan": "Manajemen",
+      "semester": "1",
+      "tentang": "Mahasiswa baru, orang tua ingin ikut survei.",
+      "peran": "pencari",
+      "hash": "3b9a9121a730b60c127ed76c71f8304b:dd8ff54e496f13222eefce2867a88307b71ad587a2075b88e67376b8e509c7c1"
+    },
+    {
+      "id": "u7",
+      "nama": "Bagas Saputra",
+      "email": "bagas@kosthub.id",
+      "hp": "081234567807",
+      "peranAwal": "pencari",
+      "kampus": "Universitas Pamulang",
+      "status": "Mahasiswa",
+      "jurusan": "Teknik Mesin",
+      "semester": "7",
+      "peran": "pencari",
+      "hash": "efd52ed93197b18ebbdbfa2f90b6da27:d9735455456c7bdae580a26740b50ea1744f7f8542df1f10c55801eba1f2e9f3"
+    },
+    {
+      "id": "u8",
+      "nama": "Salsa Nabila",
+      "email": "salsa@kosthub.id",
+      "hp": "081234567808",
+      "peranAwal": "pencari",
+      "kampus": "Universitas Pamulang",
+      "status": "Mahasiswa",
+      "jurusan": "Hukum",
+      "semester": "5",
+      "peran": "pencari",
+      "hash": "376873aa6a92361556cf049b8b311a0b:bbe6e7853457c760983102fe66ece8fc906a4c73ce8d1fa0a689dc7933134ca7"
+    }
+  ],
+  "kost": [
+    {
+      "id": "kost-putri-kontrakan-h-hasan",
+      "ownerId": "u1",
+      "nama": "KOST PUTRI & KONTRAKAN H. HASAN",
+      "tipe": "Putri",
+      "kampus": "UNPAM Pusat",
+      "alamat": "Jl. Waru 2 RT.03, Sebrang Musholla Ar-Rahmat No.61, Pamulang Barat",
+      "placeId": "ChIJCxOZBzjvaS4Rvv_2KYq6p2k",
+      "lat": -6.3443968,
+      "lng": 106.738642,
+      "jarakM": 170,
+      "harga": 750000,
+      "hargaPeriode": {
+        "tigabulan": 2182000,
+        "enambulan": 4230000,
+        "tahunan": 8100000
+      },
+      "deposit": 500000,
+      "biaya": {
+        "listrik": "Token sendiri",
+        "air": "Termasuk",
+        "kebersihan": "Rp 25.000 / bulan",
+        "denda": "Rp 10.000 / hari"
+      },
+      "kamarTotal": 12,
+      "kamarTersedia": 3,
+      "deskripsi": "Kost putri sederhana dan terjangkau, hanya beberapa langkah dari kawasan UNPAM Pusat. Suasana tenang dengan dapur bersama dan area jemur.",
+      "fasilitas": [
+        "WiFi",
+        "Kasur",
+        "Lemari",
+        "Dapur Bersama",
+        "Jemuran",
+        "Air Galon Gratis"
+      ],
+      "aturan": [
+        "Khusus putri",
+        "Dilarang membawa tamu pria ke kamar",
+        "Gerbang dikunci pukul 22.00 WIB"
+      ],
+      "fotos": {
+        "depan": "/img/kost-putri-kontrakan-h-hasan/depan.jpg?v=1796597308780"
+      },
+      "aktif": true,
+      "verifikasi": true,
+      "pilihan": false,
+      "dataContoh": true,
+      "dibuat": "2026-10-01T08:00:00.000Z",
+      "unit": [
+        {
+          "no": "A1",
+          "status": "terisi",
+          "bookingId": "b6"
+        },
+        {
+          "no": "A2",
+          "status": "terisi",
+          "penghuni": "Ilham"
+        },
+        {
+          "no": "A3",
+          "status": "terisi",
+          "penghuni": "Putri A."
+        },
+        {
+          "no": "A4",
+          "status": "terisi",
+          "penghuni": "Fajar"
+        },
+        {
+          "no": "A5",
+          "status": "terisi",
+          "penghuni": "Dewi S."
+        },
+        {
+          "no": "A6",
+          "status": "terisi",
+          "penghuni": "Bima"
+        },
+        {
+          "no": "A7",
+          "status": "terisi",
+          "penghuni": "Sari"
+        },
+        {
+          "no": "A8",
+          "status": "terisi",
+          "penghuni": "Ilham"
+        },
+        {
+          "no": "B1",
+          "status": "terisi",
+          "penghuni": "Putri A."
+        },
+        {
+          "no": "B2",
+          "status": "kosong"
+        },
+        {
+          "no": "B3",
+          "status": "kosong"
+        },
+        {
+          "no": "B4",
+          "status": "kosong"
+        }
+      ],
+      "dilihat": 412
+    },
+    {
+      "id": "guest-house-kost-akomurasih",
+      "ownerId": "u2",
+      "nama": "Guest House & Kost Akomurasih",
+      "tipe": "Campur",
+      "kampus": "UNPAM Pusat",
+      "alamat": "Jl. Kemuning 1 No.61, Pamulang Barat",
+      "placeId": "ChIJxzx2g3rvaS4R4_FmddvT9mw",
+      "lat": -6.3511567,
+      "lng": 106.7348759,
+      "jarakM": 820,
+      "harga": 950000,
+      "hargaPeriode": {
+        "tigabulan": 2764000,
+        "enambulan": 5358000,
+        "tahunan": 10260000,
+        "harian": 150000,
+        "mingguan": 850000
+      },
+      "deposit": 1000000,
+      "biaya": {
+        "listrik": "Termasuk",
+        "air": "Termasuk",
+        "kebersihan": "Termasuk",
+        "denda": "Rp 15.000 / hari"
+      },
+      "kamarTotal": 14,
+      "kamarTersedia": 5,
+      "deskripsi": "Guest house sekaligus kost bangunan baru: kamar ber-AC dengan kamar mandi dalam. Bisa disewa harian, mingguan, maupun bulanan — cocok untuk mahasiswa baru yang masih survei.",
+      "fasilitas": [
+        "AC",
+        "Kamar Mandi Dalam",
+        "WiFi",
+        "Kasur",
+        "Lemari",
+        "TV",
+        "Laundry",
+        "Parkir Motor",
+        "CCTV",
+        "Bebas 24 jam"
+      ],
+      "aturan": [
+        "Tamu wajib lapor ke penjaga",
+        "Dilarang merokok di dalam kamar",
+        "Check-out harian maksimal pukul 12.00"
+      ],
+      "fotos": {
+        "depan": "/img/guest-house-kost-akomurasih/depan.jpg?v=1796597308882"
+      },
+      "aktif": true,
+      "verifikasi": true,
+      "pilihan": false,
+      "dataContoh": true,
+      "dibuat": "2026-10-02T08:00:00.000Z",
+      "unit": [
+        {
+          "no": "A1",
+          "status": "terisi",
+          "penghuni": "Tari"
+        },
+        {
+          "no": "A2",
+          "status": "terisi",
+          "penghuni": "Doni"
+        },
+        {
+          "no": "A3",
+          "status": "terisi",
+          "penghuni": "Citra"
+        },
+        {
+          "no": "A4",
+          "status": "terisi",
+          "penghuni": "Rizky"
+        },
+        {
+          "no": "A5",
+          "status": "terisi",
+          "penghuni": "Nadia"
+        },
+        {
+          "no": "A6",
+          "status": "terisi",
+          "penghuni": "Agus"
+        },
+        {
+          "no": "A7",
+          "status": "terisi",
+          "penghuni": "Tari"
+        },
+        {
+          "no": "A8",
+          "status": "terisi",
+          "penghuni": "Doni"
+        },
+        {
+          "no": "B1",
+          "status": "terisi",
+          "penghuni": "Citra"
+        },
+        {
+          "no": "B2",
+          "status": "kosong"
+        },
+        {
+          "no": "B3",
+          "status": "kosong"
+        },
+        {
+          "no": "B4",
+          "status": "kosong"
+        },
+        {
+          "no": "B5",
+          "status": "kosong"
+        },
+        {
+          "no": "B6",
+          "status": "kosong"
+        }
+      ],
+      "dilihat": 236
+    },
+    {
+      "id": "astama-kost-pamulang",
+      "ownerId": "u1",
+      "nama": "Astama Kost Pamulang",
+      "tipe": "Putra",
+      "kampus": "UNPAM Pusat",
+      "alamat": "Blok AX 15, Jl. Permai Raya IV No.6, Pamulang Barat",
+      "placeId": "ChIJT4srRiLvaS4RwroeY7ozEiY",
+      "lat": -6.3417214,
+      "lng": 106.7331256,
+      "jarakM": 520,
+      "harga": 1300000,
+      "hargaPeriode": {
+        "tigabulan": 3783000,
+        "enambulan": 7332000,
+        "tahunan": 14040000
+      },
+      "deposit": 1300000,
+      "biaya": {
+        "listrik": "Token sendiri",
+        "air": "Termasuk",
+        "kebersihan": "Termasuk",
+        "denda": "Rp 10.000 / hari"
+      },
+      "kamarTotal": 10,
+      "kamarTersedia": 2,
+      "deskripsi": "Kost putra di kompleks perumahan yang rapi dan aman. Kamar ber-AC dengan water heater dan meja belajar, cocok untuk yang butuh fokus kuliah.",
+      "fasilitas": [
+        "AC",
+        "Kamar Mandi Dalam",
+        "WiFi",
+        "Kasur",
+        "Lemari",
+        "Meja Belajar",
+        "Water Heater",
+        "Parkir Motor",
+        "CCTV"
+      ],
+      "aturan": [
+        "Khusus putra",
+        "Tamu sampai pukul 21.00",
+        "Dilarang membawa hewan peliharaan"
+      ],
+      "fotos": {
+        "depan": "/img/astama-kost-pamulang/depan.jpg?v=1796597308856"
+      },
+      "aktif": true,
+      "verifikasi": true,
+      "pilihan": false,
+      "dataContoh": true,
+      "dibuat": "2026-10-03T08:00:00.000Z",
+      "unit": [
+        {
+          "no": "A1",
+          "status": "terisi",
+          "penghuni": "Rizky"
+        },
+        {
+          "no": "A2",
+          "status": "terisi",
+          "penghuni": "Nadia"
+        },
+        {
+          "no": "A3",
+          "status": "terisi",
+          "penghuni": "Agus"
+        },
+        {
+          "no": "A4",
+          "status": "terisi",
+          "penghuni": "Tari"
+        },
+        {
+          "no": "A5",
+          "status": "terisi",
+          "penghuni": "Doni"
+        },
+        {
+          "no": "A6",
+          "status": "terisi",
+          "penghuni": "Citra"
+        },
+        {
+          "no": "A7",
+          "status": "terisi",
+          "penghuni": "Rizky"
+        },
+        {
+          "no": "A8",
+          "status": "perbaikan",
+          "catatan": "AC rusak, menunggu teknisi"
+        },
+        {
+          "no": "B1",
+          "status": "kosong"
+        },
+        {
+          "no": "B2",
+          "status": "kosong"
+        }
+      ],
+      "dilihat": 188
+    },
+    {
+      "id": "kost-putri-witanaharja-pamulang",
+      "ownerId": "u1",
+      "nama": "Kost Putri Witanaharja Pamulang",
+      "tipe": "Putri",
+      "kampus": "UNPAM Witana",
+      "alamat": "Jl. Witana Harja II B No.9, Witana Harja Blok B, Pamulang Barat",
+      "placeId": "ChIJI6cypX7vaS4RtRJsxyshZpc",
+      "lat": -6.3477,
+      "lng": 106.7284698,
+      "jarakM": 290,
+      "harga": 1050000,
+      "hargaPeriode": {
+        "tigabulan": 3056000,
+        "enambulan": 5922000,
+        "tahunan": 11340000
+      },
+      "deposit": 1050000,
+      "biaya": {
+        "listrik": "Token sendiri",
+        "air": "Termasuk",
+        "kebersihan": "Termasuk",
+        "denda": "Rp 10.000 / hari"
+      },
+      "kamarTotal": 16,
+      "kamarTersedia": 4,
+      "deskripsi": "Kost khusus putri di dekat UNPAM Witana, tepi jalan dan dekat masjid, minimarket, serta tempat makan. Kamar lengkap dengan TV, lemari, dan meja belajar.",
+      "fasilitas": [
+        "AC",
+        "Kamar Mandi Dalam",
+        "WiFi",
+        "Kasur",
+        "Lemari",
+        "Meja Belajar",
+        "TV",
+        "Parkir Motor",
+        "CCTV"
+      ],
+      "aturan": [
+        "Khusus putri (muslimah)",
+        "Dilarang membawa tamu pria ke dalam kost",
+        "Gerbang dikunci pukul 22.00 WIB"
+      ],
+      "fotos": {
+        "depan": "/img/kost-putri-witanaharja-pamulang/depan.jpg?v=1796597308818",
+        "kamar": "/img/kost-putri-witanaharja-pamulang/kamar.jpg?v=1796597308805",
+        "lingkungan": "/img/kost-putri-witanaharja-pamulang/lingkungan.jpg?v=1796597308832"
+      },
+      "aktif": true,
+      "verifikasi": true,
+      "pilihan": true,
+      "dataContoh": true,
+      "dibuat": "2026-10-04T08:00:00.000Z",
+      "unit": [
+        {
+          "no": "A1",
+          "status": "terisi",
+          "bookingId": "b2"
+        },
+        {
+          "no": "A2",
+          "status": "terisi",
+          "penghuni": "Ilham"
+        },
+        {
+          "no": "A3",
+          "status": "terisi",
+          "penghuni": "Putri A."
+        },
+        {
+          "no": "A4",
+          "status": "terisi",
+          "penghuni": "Fajar"
+        },
+        {
+          "no": "A5",
+          "status": "terisi",
+          "penghuni": "Dewi S."
+        },
+        {
+          "no": "A6",
+          "status": "terisi",
+          "penghuni": "Bima"
+        },
+        {
+          "no": "A7",
+          "status": "terisi",
+          "penghuni": "Sari"
+        },
+        {
+          "no": "A8",
+          "status": "terisi",
+          "penghuni": "Ilham"
+        },
+        {
+          "no": "B1",
+          "status": "terisi",
+          "penghuni": "Putri A."
+        },
+        {
+          "no": "B2",
+          "status": "terisi",
+          "penghuni": "Fajar"
+        },
+        {
+          "no": "B3",
+          "status": "terisi",
+          "penghuni": "Dewi S."
+        },
+        {
+          "no": "B4",
+          "status": "terisi",
+          "penghuni": "Bima"
+        },
+        {
+          "no": "B5",
+          "status": "kosong"
+        },
+        {
+          "no": "B6",
+          "status": "kosong"
+        },
+        {
+          "no": "B7",
+          "status": "kosong"
+        },
+        {
+          "no": "B8",
+          "status": "kosong"
+        }
+      ],
+      "dilihat": 305
+    },
+    {
+      "id": "kost-pak-edi-pamulang-khusus-putri",
+      "ownerId": "u5",
+      "nama": "Kost Pak Edi Pamulang khusus Putri",
+      "tipe": "Putri",
+      "kampus": "UNPAM Witana",
+      "alamat": "Jl. H. Sanan No.45, Benda Baru, Pamulang",
+      "placeId": "ChIJx6-kOsTlaS4RyMnbI_ixTQU",
+      "lat": -6.3426335,
+      "lng": 106.7219765,
+      "jarakM": 960,
+      "harga": 900000,
+      "hargaPeriode": {
+        "tigabulan": 2619000,
+        "enambulan": 5076000,
+        "tahunan": 9720000
+      },
+      "deposit": 600000,
+      "biaya": {
+        "listrik": "Patungan",
+        "air": "Termasuk",
+        "kebersihan": "Termasuk",
+        "denda": "Rp 5.000 / hari"
+      },
+      "kamarTotal": 8,
+      "kamarTersedia": 1,
+      "deskripsi": "Kost putri dikelola langsung oleh pemilik, dekat minimarket dan penjual makanan. Suasana kekeluargaan dengan akses 24 jam.",
+      "fasilitas": [
+        "WiFi",
+        "Kasur",
+        "Lemari",
+        "Meja Belajar",
+        "Dapur Bersama",
+        "Jemuran",
+        "Bebas 24 jam"
+      ],
+      "aturan": [
+        "Khusus putri",
+        "Akses 24 jam dengan kunci pribadi",
+        "Tamu hanya di ruang tamu"
+      ],
+      "fotos": {
+        "depan": "/img/kost-pak-edi-pamulang-khusus-putri/depan.jpg?v=1796597887273",
+        "kamar-mandi": "/img/kost-pak-edi-pamulang-khusus-putri/kamar-mandi.jpg?v=1796597972254",
+        "kamar": "/img/kost-pak-edi-pamulang-khusus-putri/kamar.jpg?v=1796597938794",
+        "lingkungan": "/img/kost-pak-edi-pamulang-khusus-putri/lingkungan.jpg?v=1796597982891"
+      },
+      "aktif": true,
+      "verifikasi": true,
+      "pilihan": false,
+      "dataContoh": true,
+      "dibuat": "2026-10-05T08:00:00.000Z",
+      "unit": [
+        {
+          "no": "A1",
+          "status": "terisi",
+          "penghuni": "Ilham"
+        },
+        {
+          "no": "A2",
+          "status": "terisi",
+          "penghuni": "Putri A."
+        },
+        {
+          "no": "A3",
+          "status": "terisi",
+          "penghuni": "Fajar"
+        },
+        {
+          "no": "A4",
+          "status": "terisi",
+          "penghuni": "Dewi S."
+        },
+        {
+          "no": "A5",
+          "status": "terisi",
+          "penghuni": "Bima"
+        },
+        {
+          "no": "A6",
+          "status": "terisi",
+          "penghuni": "Sari"
+        },
+        {
+          "no": "A7",
+          "status": "terisi",
+          "penghuni": "Ilham"
+        },
+        {
+          "no": "A8",
+          "status": "kosong"
+        }
+      ],
+      "dilihat": 145
+    },
+    {
+      "id": "kost-tikungan-pamulang",
+      "ownerId": "u2",
+      "nama": "Kost Tikungan Pamulang",
+      "tipe": "Putra",
+      "kampus": "UNPAM Witana",
+      "alamat": "Jl. Witana Harja Raya, Tikungan Kembang, Pamulang",
+      "placeId": "ChIJO8DikxzvaS4Rivi-qmP_H4c",
+      "lat": -6.3448709,
+      "lng": 106.7301291,
+      "jarakM": 80,
+      "harga": 800000,
+      "hargaPeriode": {
+        "tigabulan": 2328000,
+        "enambulan": 4512000,
+        "tahunan": 8640000
+      },
+      "deposit": 400000,
+      "biaya": {
+        "listrik": "Token sendiri",
+        "air": "Termasuk",
+        "kebersihan": "Termasuk",
+        "denda": "Rp 5.000 / hari"
+      },
+      "kamarTotal": 15,
+      "kamarTersedia": 6,
+      "deskripsi": "Kost putra hemat di Jl. Witana Harja Raya, hanya beberapa menit berjalan ke UNPAM Witana. Kulkas bersama dan air galon gratis.",
+      "fasilitas": [
+        "WiFi",
+        "Kasur",
+        "Lemari",
+        "Parkir Motor",
+        "Kulkas Bersama",
+        "Jemuran",
+        "Air Galon Gratis"
+      ],
+      "aturan": [
+        "Khusus putra",
+        "Dilarang membawa minuman keras",
+        "Patuhi tata tertib lingkungan setempat"
+      ],
+      "fotos": {
+        "depan": "/img/kost-tikungan-pamulang/depan.jpg?v=1796597308957",
+        "kamar": "/img/kost-tikungan-pamulang/kamar.jpg?v=1796597308943",
+        "kamar-mandi": "/img/kost-tikungan-pamulang/kamar-mandi.jpg?v=1796597308970"
+      },
+      "aktif": true,
+      "verifikasi": false,
+      "pilihan": false,
+      "dataContoh": true,
+      "dibuat": "2026-10-06T08:00:00.000Z",
+      "unit": [
+        {
+          "no": "A1",
+          "status": "terisi",
+          "bookingId": "b1"
+        },
+        {
+          "no": "A2",
+          "status": "terisi",
+          "penghuni": "Dewi S."
+        },
+        {
+          "no": "A3",
+          "status": "terisi",
+          "penghuni": "Bima"
+        },
+        {
+          "no": "A4",
+          "status": "terisi",
+          "penghuni": "Sari"
+        },
+        {
+          "no": "A5",
+          "status": "terisi",
+          "penghuni": "Ilham"
+        },
+        {
+          "no": "A6",
+          "status": "terisi",
+          "penghuni": "Putri A."
+        },
+        {
+          "no": "A7",
+          "status": "terisi",
+          "penghuni": "Fajar"
+        },
+        {
+          "no": "A8",
+          "status": "terisi",
+          "penghuni": "Dewi S."
+        },
+        {
+          "no": "B1",
+          "status": "terisi",
+          "penghuni": "Bima"
+        },
+        {
+          "no": "B2",
+          "status": "kosong"
+        },
+        {
+          "no": "B3",
+          "status": "kosong"
+        },
+        {
+          "no": "B4",
+          "status": "kosong"
+        },
+        {
+          "no": "B5",
+          "status": "kosong"
+        },
+        {
+          "no": "B6",
+          "status": "kosong"
+        },
+        {
+          "no": "B7",
+          "status": "kosong"
+        }
+      ],
+      "dilihat": 276
+    },
+    {
+      "id": "kost-king-viktor",
+      "ownerId": "u2",
+      "nama": "Kost King Viktor",
+      "tipe": "Campur",
+      "kampus": "UNPAM Viktor",
+      "alamat": "Babakan, Setu, Tangerang Selatan (tepi Jl. Buaran)",
+      "placeId": "ChIJe2RY0yblaS4Rrkr_UIoFH-M",
+      "lat": -6.3513253,
+      "lng": 106.6899476,
+      "jarakM": 610,
+      "harga": 1500000,
+      "hargaPeriode": {
+        "tigabulan": 4365000,
+        "enambulan": 8460000,
+        "tahunan": 16200000,
+        "harian": 180000,
+        "mingguan": 1000000
+      },
+      "deposit": 1500000,
+      "biaya": {
+        "listrik": "Token sendiri",
+        "air": "Termasuk",
+        "kebersihan": "Termasuk",
+        "denda": "Rp 15.000 / hari"
+      },
+      "kamarTotal": 18,
+      "kamarTersedia": 3,
+      "deskripsi": "Kost bersih dengan pelataran parkir luas di dalam pagar dan CCTV. Kamar ber-AC dan kamar mandi dalam, dekat UNPAM Viktor.",
+      "fasilitas": [
+        "AC",
+        "Kamar Mandi Dalam",
+        "WiFi",
+        "Kasur",
+        "Lemari",
+        "Meja Belajar",
+        "Parkir Motor",
+        "Parkir Mobil",
+        "CCTV",
+        "Bebas 24 jam"
+      ],
+      "aturan": [
+        "Penghuni putra dan putri dipisah lantai",
+        "Tamu lawan jenis hanya di area depan",
+        "Parkir di dalam pagar, wajib kunci ganda"
+      ],
+      "fotos": {
+        "depan": "/img/kost-king-viktor/depan.jpg?v=1796597308919",
+        "kamar": "/img/kost-king-viktor/kamar.jpg?v=1796597308906"
+      },
+      "aktif": true,
+      "verifikasi": true,
+      "pilihan": false,
+      "dataContoh": true,
+      "dibuat": "2026-10-07T08:00:00.000Z",
+      "unit": [
+        {
+          "no": "A1",
+          "status": "terisi",
+          "penghuni": "Ilham"
+        },
+        {
+          "no": "A2",
+          "status": "terisi",
+          "penghuni": "Putri A."
+        },
+        {
+          "no": "A3",
+          "status": "terisi",
+          "penghuni": "Fajar"
+        },
+        {
+          "no": "A4",
+          "status": "terisi",
+          "penghuni": "Dewi S."
+        },
+        {
+          "no": "A5",
+          "status": "terisi",
+          "penghuni": "Bima"
+        },
+        {
+          "no": "A6",
+          "status": "terisi",
+          "penghuni": "Sari"
+        },
+        {
+          "no": "A7",
+          "status": "terisi",
+          "penghuni": "Ilham"
+        },
+        {
+          "no": "A8",
+          "status": "terisi",
+          "penghuni": "Putri A."
+        },
+        {
+          "no": "B1",
+          "status": "terisi",
+          "penghuni": "Fajar"
+        },
+        {
+          "no": "B2",
+          "status": "terisi",
+          "penghuni": "Dewi S."
+        },
+        {
+          "no": "B3",
+          "status": "terisi",
+          "penghuni": "Bima"
+        },
+        {
+          "no": "B4",
+          "status": "terisi",
+          "penghuni": "Sari"
+        },
+        {
+          "no": "B5",
+          "status": "terisi",
+          "penghuni": "Ilham"
+        },
+        {
+          "no": "B6",
+          "status": "terisi",
+          "penghuni": "Putri A."
+        },
+        {
+          "no": "B7",
+          "status": "terisi",
+          "penghuni": "Fajar"
+        },
+        {
+          "no": "B8",
+          "status": "kosong"
+        },
+        {
+          "no": "C1",
+          "status": "kosong"
+        },
+        {
+          "no": "C2",
+          "status": "kosong"
+        }
+      ],
+      "dilihat": 358
+    },
+    {
+      "id": "cendana-kost-dekat-unpam-viktor",
+      "ownerId": "u5",
+      "nama": "Cendana Kost dekat Unpam Viktor",
+      "tipe": "Putra",
+      "kampus": "UNPAM Viktor",
+      "alamat": "Gg. Klp. Gading 2 (masuk dari Serpong Paradise City Cluster Cendana), Babakan, Setu",
+      "placeId": "ChIJG4m0K9PlaS4Rf65FsMfXvK0",
+      "lat": -6.3519757,
+      "lng": 106.6959157,
+      "jarakM": 810,
+      "harga": 850000,
+      "hargaPeriode": {
+        "tigabulan": 2474000,
+        "enambulan": 4794000,
+        "tahunan": 9180000
+      },
+      "deposit": 500000,
+      "biaya": {
+        "listrik": "Patungan",
+        "air": "Termasuk",
+        "kebersihan": "Rp 20.000 / bulan",
+        "denda": "Rp 5.000 / hari"
+      },
+      "kamarTotal": 12,
+      "kamarTersedia": 4,
+      "deskripsi": "Kost rapi dengan dapur bersama lengkap, area jemur luas, dan WiFi di setiap lantai. Dikelola ibu kost yang sigap menangani keluhan.",
+      "fasilitas": [
+        "WiFi",
+        "Kasur",
+        "Lemari",
+        "Dapur Bersama",
+        "Jemuran",
+        "Parkir Motor",
+        "Kulkas Bersama"
+      ],
+      "aturan": [
+        "Khusus putra",
+        "Gerbang ditutup pukul 23.00",
+        "Jaga kebersihan dapur bersama"
+      ],
+      "fotos": {
+        "depan": "/img/cendana-kost-dekat-unpam-viktor/depan.jpg?v=1796597308996",
+        "lingkungan": "/img/cendana-kost-dekat-unpam-viktor/lingkungan.jpg?v=1796597309009"
+      },
+      "aktif": true,
+      "verifikasi": true,
+      "pilihan": false,
+      "dataContoh": true,
+      "dibuat": "2026-10-08T08:00:00.000Z",
+      "unit": [
+        {
+          "no": "A1",
+          "status": "terisi",
+          "bookingId": "b5"
+        },
+        {
+          "no": "A2",
+          "status": "terisi",
+          "penghuni": "Ilham"
+        },
+        {
+          "no": "A3",
+          "status": "terisi",
+          "penghuni": "Putri A."
+        },
+        {
+          "no": "A4",
+          "status": "terisi",
+          "penghuni": "Fajar"
+        },
+        {
+          "no": "A5",
+          "status": "terisi",
+          "penghuni": "Dewi S."
+        },
+        {
+          "no": "A6",
+          "status": "terisi",
+          "penghuni": "Bima"
+        },
+        {
+          "no": "A7",
+          "status": "terisi",
+          "penghuni": "Sari"
+        },
+        {
+          "no": "A8",
+          "status": "terisi",
+          "penghuni": "Ilham"
+        },
+        {
+          "no": "B1",
+          "status": "kosong"
+        },
+        {
+          "no": "B2",
+          "status": "kosong"
+        },
+        {
+          "no": "B3",
+          "status": "kosong"
+        },
+        {
+          "no": "B4",
+          "status": "kosong"
+        }
+      ],
+      "dilihat": 221
+    }
+  ],
+  "booking": [
+    {
+      "id": "b1",
+      "kostId": "kost-tikungan-pamulang",
+      "pencariId": "u3",
+      "tanggalMasuk": "2026-11-01",
+      "periode": "bulanan",
+      "jumlah": 6,
+      "tanggalAkhir": "2027-05-01",
+      "rincian": {
+        "sewa": 4800000,
+        "deposit": 400000,
+        "total": 5200000
+      },
+      "catatan": "Mahasiswa semester 5 Teknik Informatika.",
+      "status": "menghuni",
+      "dibuat": "2026-10-20T08:00:00.000Z",
+      "diprosesAt": "2026-10-21T08:00:00.000Z",
+      "catatanPemilik": {
+        "teks": "Bayar tepat waktu, ramah.",
+        "tag": "Lancar"
+      },
+      "log": [
+        {
+          "status": "menunggu",
+          "at": "2026-10-20T08:00:00.000Z",
+          "ket": "Pengajuan dikirim"
+        },
+        {
+          "status": "disetujui",
+          "at": "2026-10-21T08:00:00.000Z",
+          "ket": "Pengajuan disetujui pemilik"
+        },
+        {
+          "status": "menghuni",
+          "at": "2026-11-01T08:00:00.000Z",
+          "ket": "Check-in: mulai menghuni kamar"
+        }
+      ],
+      "unitNo": "A1"
+    },
+    {
+      "id": "b2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "pencariId": "u4",
+      "tanggalMasuk": "2026-09-01",
+      "periode": "bulanan",
+      "jumlah": 12,
+      "tanggalAkhir": "2027-09-01",
+      "rincian": {
+        "sewa": 12600000,
+        "deposit": 1050000,
+        "total": 13650000
+      },
+      "catatan": "",
+      "status": "menghuni",
+      "dibuat": "2026-08-20T08:00:00.000Z",
+      "diprosesAt": "2026-08-21T08:00:00.000Z",
+      "log": [
+        {
+          "status": "menunggu",
+          "at": "2026-08-20T08:00:00.000Z",
+          "ket": "Pengajuan dikirim"
+        },
+        {
+          "status": "disetujui",
+          "at": "2026-08-21T08:00:00.000Z",
+          "ket": "Pengajuan disetujui pemilik"
+        },
+        {
+          "status": "menghuni",
+          "at": "2026-09-01T08:00:00.000Z",
+          "ket": "Check-in: mulai menghuni kamar"
+        },
+        {
+          "status": "menghuni",
+          "at": "2026-12-04T10:00:00.000Z",
+          "ket": "Mengajukan perpanjangan 6 bulanan (1x)"
+        }
+      ],
+      "unitNo": "A1",
+      "perpanjangan": {
+        "periode": "enambulan",
+        "jumlah": 1,
+        "status": "menunggu",
+        "at": "2026-12-04T10:00:00.000Z",
+        "total": 5922000,
+        "akhirBaru": "2028-03-01"
+      }
+    },
+    {
+      "id": "b3",
+      "kostId": "kost-pak-edi-pamulang-khusus-putri",
+      "pencariId": "u6",
+      "tanggalMasuk": "2026-12-15",
+      "periode": "bulanan",
+      "jumlah": 6,
+      "tanggalAkhir": "2027-06-15",
+      "rincian": {
+        "sewa": 5400000,
+        "deposit": 600000,
+        "total": 6000000
+      },
+      "catatan": "Pindah dari luar kota, tolong info jam gerbang.",
+      "status": "menunggu",
+      "dibuat": "2026-12-03T08:00:00.000Z",
+      "log": [
+        {
+          "status": "menunggu",
+          "at": "2026-12-03T08:00:00.000Z",
+          "ket": "Pengajuan dikirim"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "kostId": "astama-kost-pamulang",
+      "pencariId": "u3",
+      "tanggalMasuk": "2026-12-20",
+      "periode": "tigabulan",
+      "jumlah": 1,
+      "tanggalAkhir": "2027-03-20",
+      "rincian": {
+        "sewa": 3783000,
+        "deposit": 1300000,
+        "total": 5083000
+      },
+      "catatan": "Bisa survei dulu sebelum pindah?",
+      "status": "menunggu",
+      "dibuat": "2026-12-03T10:00:00.000Z",
+      "log": [
+        {
+          "status": "menunggu",
+          "at": "2026-12-03T08:00:00.000Z",
+          "ket": "Pengajuan dikirim"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "kostId": "cendana-kost-dekat-unpam-viktor",
+      "pencariId": "u7",
+      "tanggalMasuk": "2026-12-10",
+      "periode": "bulanan",
+      "jumlah": 6,
+      "tanggalAkhir": "2027-06-10",
+      "rincian": {
+        "sewa": 5100000,
+        "deposit": 500000,
+        "total": 5600000
+      },
+      "catatan": "Teknik Mesin semester 7, tidak merokok.",
+      "status": "disetujui",
+      "dibuat": "2026-12-01T08:00:00.000Z",
+      "diprosesAt": "2026-12-02T08:00:00.000Z",
+      "log": [
+        {
+          "status": "menunggu",
+          "at": "2026-12-01T08:00:00.000Z",
+          "ket": "Pengajuan dikirim"
+        },
+        {
+          "status": "disetujui",
+          "at": "2026-12-02T08:00:00.000Z",
+          "ket": "Pengajuan disetujui pemilik"
+        }
+      ],
+      "unitNo": "A1"
+    },
+    {
+      "id": "b6",
+      "kostId": "kost-putri-kontrakan-h-hasan",
+      "pencariId": "u8",
+      "tanggalMasuk": "2026-10-01",
+      "periode": "bulanan",
+      "jumlah": 6,
+      "tanggalAkhir": "2027-04-01",
+      "rincian": {
+        "sewa": 4500000,
+        "deposit": 500000,
+        "total": 5000000
+      },
+      "catatan": "",
+      "status": "menghuni",
+      "dibuat": "2026-09-20T08:00:00.000Z",
+      "diprosesAt": "2026-09-21T08:00:00.000Z",
+      "log": [
+        {
+          "status": "menunggu",
+          "at": "2026-09-20T08:00:00.000Z",
+          "ket": "Pengajuan dikirim"
+        },
+        {
+          "status": "disetujui",
+          "at": "2026-09-21T08:00:00.000Z",
+          "ket": "Pengajuan disetujui pemilik"
+        },
+        {
+          "status": "menghuni",
+          "at": "2026-10-01T08:00:00.000Z",
+          "ket": "Check-in: mulai menghuni kamar"
+        }
+      ],
+      "unitNo": "A1"
+    },
+    {
+      "id": "b7",
+      "kostId": "astama-kost-pamulang",
+      "pencariId": "u7",
+      "tanggalMasuk": "2026-07-01",
+      "periode": "bulanan",
+      "jumlah": 4,
+      "tanggalAkhir": "2026-11-01",
+      "rincian": {
+        "sewa": 5200000,
+        "deposit": 1300000,
+        "total": 6500000
+      },
+      "catatan": "",
+      "status": "selesai",
+      "dibuat": "2026-06-20T08:00:00.000Z",
+      "diprosesAt": "2026-06-21T08:00:00.000Z",
+      "log": [
+        {
+          "status": "menunggu",
+          "at": "2026-06-20T08:00:00.000Z",
+          "ket": "Pengajuan dikirim"
+        },
+        {
+          "status": "disetujui",
+          "at": "2026-06-21T08:00:00.000Z",
+          "ket": "Pengajuan disetujui pemilik"
+        },
+        {
+          "status": "menghuni",
+          "at": "2026-07-01T08:00:00.000Z",
+          "ket": "Check-in: mulai menghuni kamar"
+        },
+        {
+          "status": "selesai",
+          "at": "2026-11-01T08:00:00.000Z",
+          "ket": "Sewa diakhiri oleh pemilik"
+        }
+      ]
+    },
+    {
+      "id": "b8",
+      "kostId": "guest-house-kost-akomurasih",
+      "pencariId": "u8",
+      "tanggalMasuk": "2026-06-01",
+      "periode": "bulanan",
+      "jumlah": 4,
+      "tanggalAkhir": "2026-10-01",
+      "rincian": {
+        "sewa": 3800000,
+        "deposit": 1000000,
+        "total": 4800000
+      },
+      "catatan": "",
+      "status": "selesai",
+      "dibuat": "2026-05-20T08:00:00.000Z",
+      "diprosesAt": "2026-05-21T08:00:00.000Z",
+      "log": [
+        {
+          "status": "menunggu",
+          "at": "2026-05-20T08:00:00.000Z",
+          "ket": "Pengajuan dikirim"
+        },
+        {
+          "status": "disetujui",
+          "at": "2026-05-21T08:00:00.000Z",
+          "ket": "Pengajuan disetujui pemilik"
+        },
+        {
+          "status": "menghuni",
+          "at": "2026-06-01T08:00:00.000Z",
+          "ket": "Check-in: mulai menghuni kamar"
+        },
+        {
+          "status": "selesai",
+          "at": "2026-10-01T08:00:00.000Z",
+          "ket": "Sewa diakhiri oleh pemilik"
+        }
+      ]
+    }
+  ],
+  "pesan": [
+    {
+      "id": "m1",
+      "bookingId": "b1",
+      "fromId": null,
+      "teks": "Pengajuan sewa untuk Kost Tikungan Pamulang disetujui. Selamat bergabung! Silakan hubungi pemilik lewat sini.",
+      "at": "2026-10-21T08:00:00.000Z",
+      "dibaca": [],
+      "tipe": "sistem"
+    },
+    {
+      "id": "m2",
+      "bookingId": "b1",
+      "fromId": "u3",
+      "teks": "Terima kasih Pak Totno. Kalau mau ambil kunci kamar bisa kapan ya?",
+      "at": "2026-10-21T09:10:00.000Z",
+      "dibaca": [
+        "u3",
+        "u2"
+      ]
+    },
+    {
+      "id": "m3",
+      "bookingId": "b1",
+      "fromId": "u2",
+      "teks": "Sama-sama Andi. Kunci bisa diambil tanggal 1 November sore, kamar nomor 7 ya.",
+      "at": "2026-10-21T09:30:00.000Z",
+      "dibaca": [
+        "u2",
+        "u3"
+      ]
+    },
+    {
+      "id": "m4",
+      "bookingId": "b1",
+      "fromId": "u3",
+      "teks": "Pak, lampu di kamar saya agak berkedip. Mohon dicek ya.",
+      "at": "2026-12-03T13:00:00.000Z",
+      "dibaca": [
+        "u3"
+      ]
+    },
+    {
+      "id": "m5",
+      "bookingId": "b2",
+      "fromId": null,
+      "teks": "Pengajuan sewa untuk Kost Putri Witanaharja Pamulang disetujui. Selamat bergabung! Silakan hubungi pemilik lewat sini.",
+      "at": "2026-08-21T08:00:00.000Z",
+      "dibaca": [],
+      "tipe": "sistem"
+    },
+    {
+      "id": "m6",
+      "bookingId": "b2",
+      "fromId": "u4",
+      "teks": "Selamat sore Bu, minggu depan boleh ada keluarga datang berkunjung?",
+      "at": "2026-12-03T10:00:00.000Z",
+      "dibaca": [
+        "u4"
+      ]
+    },
+    {
+      "id": "m7",
+      "bookingId": "b2",
+      "fromId": "u1",
+      "teks": "Boleh Sinta, cukup di ruang tamu ya dan mohon lapor ke saya dulu.",
+      "at": "2026-12-03T10:14:00.000Z",
+      "dibaca": [
+        "u1"
+      ]
+    },
+    {
+      "id": "m8",
+      "bookingId": "q1",
+      "fromId": "u6",
+      "teks": "Permisi Bu, kamar putri masih kosong? Dan biaya listrik sudah termasuk atau tidak?",
+      "at": "2026-12-03T09:00:00.000Z",
+      "dibaca": [
+        "u6",
+        "u1"
+      ]
+    },
+    {
+      "id": "m9",
+      "bookingId": "q1",
+      "fromId": "u1",
+      "teks": "Halo Rina, masih ada 3 kamar. Listrik pakai token sendiri ya.",
+      "at": "2026-12-03T09:12:00.000Z",
+      "dibaca": [
+        "u1",
+        "u6"
+      ]
+    },
+    {
+      "id": "m10",
+      "bookingId": "q1",
+      "fromId": "u6",
+      "teks": "Baik Bu, saya mau survei hari Selasa boleh?",
+      "at": "2026-12-03T09:30:00.000Z",
+      "dibaca": [
+        "u6",
+        "u1"
+      ]
+    },
+    {
+      "id": "m11",
+      "bookingId": "q1",
+      "fromId": "u1",
+      "teks": "Boleh, silakan ajukan jadwalnya lewat tombol Jadwalkan Survei ya.",
+      "at": "2026-12-03T09:41:00.000Z",
+      "dibaca": [
+        "u1"
+      ]
+    },
+    {
+      "id": "m12",
+      "bookingId": "q2",
+      "fromId": "u3",
+      "teks": "Permisi Bu, kamar AC masih ada? Parkir motornya muat berapa?",
+      "at": "2026-12-04T08:05:00.000Z",
+      "dibaca": [
+        "u3"
+      ]
+    },
+    {
+      "id": "m13",
+      "bookingId": "b6",
+      "fromId": null,
+      "teks": "Pengajuan sewa untuk KOST PUTRI & KONTRAKAN H. HASAN disetujui. Selamat bergabung!",
+      "at": "2026-09-21T08:00:00.000Z",
+      "dibaca": [],
+      "tipe": "sistem"
+    },
+    {
+      "id": "m14",
+      "bookingId": "b6",
+      "fromId": "u1",
+      "teks": "Halo Salsa, pengingat pembayaran dari KOST PUTRI & KONTRAKAN H. HASAN: tagihan \"Sewa bulan ke-3\" sebesar Rp 750.000 jatuh tempo 1 Desember 2026 (jatuh tempo hari ini). Mohon segera dibayar lewat menu Riwayat Sewa › Pembayaran. Terima kasih.",
+      "at": "2026-12-02T08:00:00.000Z",
+      "dibaca": [
+        "u1"
+      ],
+      "otomatis": true
+    },
+    {
+      "id": "m15",
+      "bookingId": "b5",
+      "fromId": null,
+      "teks": "Pengajuan sewa untuk Cendana Kost dekat Unpam Viktor disetujui. Tagihan pertama sudah dibuat di Riwayat Sewa › Pembayaran.",
+      "at": "2026-12-02T08:00:00.000Z",
+      "dibaca": [],
+      "tipe": "sistem"
+    },
+    {
+      "id": "m16",
+      "bookingId": "b2",
+      "fromId": null,
+      "teks": "Pembayaran \"Sewa bulan ke-4\" (Rp 1.050.000) dikirim via Transfer Bank, menunggu konfirmasi pemilik.",
+      "at": "2026-12-04T09:00:00.000Z",
+      "dibaca": [],
+      "tipe": "sistem"
+    },
+    {
+      "id": "mb586781baf",
+      "bookingId": "b1",
+      "fromId": "u2",
+      "teks": "Halo Andi, pengingat pembayaran dari Kost Tikungan Pamulang: tagihan \"Sewa bulan ke-2\" sebesar Rp 800.000 sudah lewat jatuh tempo 6 hari (jatuh tempo 1 Desember 2026). Mohon segera dibayar lewat menu Riwayat Sewa › Pembayaran. Terima kasih.",
+      "at": "2026-12-06T23:00:53.632Z",
+      "dibaca": [
+        "u2"
+      ],
+      "otomatis": true
+    }
+  ],
+  "tiket": [
+    {
+      "id": "t1",
+      "bookingId": "b1",
+      "judul": "Lampu kamar berkedip",
+      "kategori": "Perbaikan",
+      "deskripsi": "Lampu utama berkedip sejak 2 hari lalu.",
+      "status": "baru",
+      "tanggapan": "",
+      "dibuat": "2026-12-03T13:05:00.000Z"
+    }
+  ],
+  "pengumuman": [
+    {
+      "id": "a1",
+      "kostId": "kost-tikungan-pamulang",
+      "judul": "Air mati Sabtu pagi",
+      "isi": "Ada perbaikan pipa utama Sabtu, 5 Desember pukul 08.00–12.00. Mohon tampung air secukupnya.",
+      "at": "2026-12-03T07:00:00.000Z"
+    },
+    {
+      "id": "a2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "judul": "Pembayaran bulanan paling lambat tanggal 5",
+      "isi": "Pembayaran kost bulan Desember paling lambat tanggal 5. Transfer ke rekening yang tertera di papan pengumuman.",
+      "at": "2026-12-01T07:00:00.000Z"
+    }
+  ],
+  "tanya": [
+    {
+      "id": "q1",
+      "kostId": "kost-putri-kontrakan-h-hasan",
+      "pencariId": "u6",
+      "dibuat": "2026-12-03T09:00:00.000Z"
+    },
+    {
+      "id": "q2",
+      "kostId": "astama-kost-pamulang",
+      "pencariId": "u3",
+      "dibuat": "2026-12-04T08:05:00.000Z"
+    }
+  ],
+  "survei": [
+    {
+      "id": "s1",
+      "kostId": "cendana-kost-dekat-unpam-viktor",
+      "pencariId": "u3",
+      "tanggal": "2026-12-07",
+      "jam": "10:00",
+      "catatan": "Datang bersama teman.",
+      "status": "disetujui",
+      "dibuat": "2026-12-02T09:00:00.000Z"
+    },
+    {
+      "id": "s2",
+      "kostId": "kost-putri-kontrakan-h-hasan",
+      "pencariId": "u6",
+      "tanggal": "2026-12-08",
+      "jam": "14:00",
+      "catatan": "Datang bersama ibu.",
+      "status": "menunggu",
+      "dibuat": "2026-12-03T09:45:00.000Z"
+    },
+    {
+      "id": "s3",
+      "kostId": "kost-pak-edi-pamulang-khusus-putri",
+      "pencariId": "u4",
+      "tanggal": "2026-08-10",
+      "jam": "15:00",
+      "catatan": "",
+      "status": "selesai",
+      "dibuat": "2026-08-05T08:00:00.000Z"
+    },
+    {
+      "id": "s4",
+      "kostId": "kost-tikungan-pamulang",
+      "pencariId": "u3",
+      "tanggal": "2026-10-10",
+      "jam": "15:00",
+      "catatan": "",
+      "status": "selesai",
+      "dibuat": "2026-10-05T08:00:00.000Z",
+      "diprosesAt": "2026-10-10T16:00:00.000Z"
+    }
+  ],
+  "ulasan": [
+    {
+      "id": "r1",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "userId": "u4",
+      "jenis": "Penghuni",
+      "rating": 5,
+      "teks": "Kamar luas dan bersih, ibu kost ramah dan cepat tanggap. Ke kampus tinggal jalan kaki.",
+      "at": "2026-11-12T10:00:00.000Z",
+      "balasan": {
+        "teks": "Terima kasih Sinta, semoga betah terus ya!",
+        "at": "2026-11-12T20:00:00.000Z"
+      }
+    },
+    {
+      "id": "r2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "userId": "u8",
+      "jenis": "Penghuni",
+      "rating": 4,
+      "teks": "Aman dan nyaman, hanya parkir motor agak terbatas kalau malam.",
+      "at": "2026-10-02T10:00:00.000Z",
+      "balasan": null
+    },
+    {
+      "id": "r3",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "userId": "u7",
+      "jenis": "Pernah survei",
+      "rating": 5,
+      "teks": "Bangunan rapi, pemilik menjelaskan aturan dengan jelas saat survei.",
+      "at": "2026-09-15T10:00:00.000Z",
+      "balasan": null
+    },
+    {
+      "id": "r4",
+      "kostId": "kost-putri-kontrakan-h-hasan",
+      "userId": "u8",
+      "jenis": "Penghuni",
+      "rating": 5,
+      "teks": "Harga bersahabat untuk kantong mahasiswa, dapurnya bersih dan lingkungannya tenang.",
+      "at": "2026-11-05T10:00:00.000Z",
+      "balasan": null
+    },
+    {
+      "id": "r5",
+      "kostId": "kost-putri-kontrakan-h-hasan",
+      "userId": "u6",
+      "jenis": "Pernah survei",
+      "rating": 4,
+      "teks": "Kamar standar tapi bersih. WiFi cukup untuk kuliah daring.",
+      "at": "2026-11-20T10:00:00.000Z",
+      "balasan": null
+    },
+    {
+      "id": "r6",
+      "kostId": "kost-tikungan-pamulang",
+      "userId": "u3",
+      "jenis": "Penghuni",
+      "rating": 5,
+      "teks": "Lokasi strategis ke UNPAM Witana, pemilik fast respon kalau ada keluhan.",
+      "at": "2026-11-25T10:00:00.000Z",
+      "balasan": {
+        "teks": "Terima kasih Andi!",
+        "at": "2026-11-25T20:00:00.000Z"
+      }
+    },
+    {
+      "id": "r7",
+      "kostId": "kost-tikungan-pamulang",
+      "userId": "u7",
+      "jenis": "Penghuni",
+      "rating": 4,
+      "teks": "Murah dan cukup lengkap. Air galon gratis sangat membantu.",
+      "at": "2026-10-18T10:00:00.000Z",
+      "balasan": null
+    },
+    {
+      "id": "r8",
+      "kostId": "guest-house-kost-akomurasih",
+      "userId": "u7",
+      "jenis": "Penghuni",
+      "rating": 5,
+      "teks": "Bangunan baru, kamar ber-AC dan kamar mandi dalam. Worth it untuk harganya.",
+      "at": "2026-11-08T10:00:00.000Z",
+      "balasan": null
+    },
+    {
+      "id": "r9",
+      "kostId": "guest-house-kost-akomurasih",
+      "userId": "u8",
+      "jenis": "Penghuni",
+      "rating": 5,
+      "teks": "Bersih dan aman, bisa sewa mingguan waktu saya masih cari kost tetap.",
+      "at": "2026-10-22T10:00:00.000Z",
+      "balasan": null
+    },
+    {
+      "id": "r10",
+      "kostId": "guest-house-kost-akomurasih",
+      "userId": "u4",
+      "jenis": "Pernah survei",
+      "rating": 4,
+      "teks": "Penjaga ramah, kamar rapi. Agak ramai karena ada tamu harian.",
+      "at": "2026-09-02T10:00:00.000Z",
+      "balasan": null
+    },
+    {
+      "id": "r11",
+      "kostId": "kost-king-viktor",
+      "userId": "u7",
+      "jenis": "Penghuni",
+      "rating": 5,
+      "teks": "Parkir luas dalam pagar dan ada CCTV. Kamar ber-AC dingin dan bersih.",
+      "at": "2026-11-14T10:00:00.000Z",
+      "balasan": null
+    },
+    {
+      "id": "r12",
+      "kostId": "kost-king-viktor",
+      "userId": "u8",
+      "jenis": "Penghuni",
+      "rating": 4,
+      "teks": "Nyaman, hanya jarak ke gerbang kampus lumayan kalau hujan.",
+      "at": "2026-10-10T10:00:00.000Z",
+      "balasan": null
+    },
+    {
+      "id": "r13",
+      "kostId": "cendana-kost-dekat-unpam-viktor",
+      "userId": "u7",
+      "jenis": "Penghuni",
+      "rating": 4,
+      "teks": "Dapur lengkap, tempat jemur besar, ibu kost sigap kalau ada keluhan.",
+      "at": "2026-11-02T10:00:00.000Z",
+      "balasan": null
+    },
+    {
+      "id": "r14",
+      "kostId": "kost-pak-edi-pamulang-khusus-putri",
+      "userId": "u4",
+      "jenis": "Pernah survei",
+      "rating": 5,
+      "teks": "Pemilik ramah dan akses 24 jam sangat membantu untuk yang sering pulang malam.",
+      "at": "2026-08-12T10:00:00.000Z",
+      "balasan": null
+    }
+  ],
+  "tagihan": [
+    {
+      "id": "g_b1_1",
+      "bookingId": "b1",
+      "kostId": "kost-tikungan-pamulang",
+      "pencariId": "u3",
+      "urut": 1,
+      "ket": "Sewa bulan ke-1 + deposit",
+      "jumlah": 1200000,
+      "jatuhTempo": "2026-11-01",
+      "status": "lunas",
+      "dibuat": "2026-10-20T08:00:00.000Z",
+      "dibayarAt": "2026-11-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b10",
+        "catatan": "",
+        "at": "2026-11-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b1_2",
+      "bookingId": "b1",
+      "kostId": "kost-tikungan-pamulang",
+      "pencariId": "u3",
+      "urut": 2,
+      "ket": "Sewa bulan ke-2",
+      "jumlah": 800000,
+      "jatuhTempo": "2026-12-01",
+      "status": "belum",
+      "dibuat": "2026-10-20T08:00:00.000Z",
+      "pengingat": 1,
+      "pengingatAt": "2026-12-06T23:00:53.632Z"
+    },
+    {
+      "id": "g_b1_3",
+      "bookingId": "b1",
+      "kostId": "kost-tikungan-pamulang",
+      "pencariId": "u3",
+      "urut": 3,
+      "ket": "Sewa bulan ke-3",
+      "jumlah": 800000,
+      "jatuhTempo": "2027-01-01",
+      "status": "belum",
+      "dibuat": "2026-10-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b1_4",
+      "bookingId": "b1",
+      "kostId": "kost-tikungan-pamulang",
+      "pencariId": "u3",
+      "urut": 4,
+      "ket": "Sewa bulan ke-4",
+      "jumlah": 800000,
+      "jatuhTempo": "2027-02-01",
+      "status": "belum",
+      "dibuat": "2026-10-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b1_5",
+      "bookingId": "b1",
+      "kostId": "kost-tikungan-pamulang",
+      "pencariId": "u3",
+      "urut": 5,
+      "ket": "Sewa bulan ke-5",
+      "jumlah": 800000,
+      "jatuhTempo": "2027-03-01",
+      "status": "belum",
+      "dibuat": "2026-10-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b1_6",
+      "bookingId": "b1",
+      "kostId": "kost-tikungan-pamulang",
+      "pencariId": "u3",
+      "urut": 6,
+      "ket": "Sewa bulan ke-6",
+      "jumlah": 800000,
+      "jatuhTempo": "2027-04-01",
+      "status": "belum",
+      "dibuat": "2026-10-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b2_1",
+      "bookingId": "b2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "pencariId": "u4",
+      "urut": 1,
+      "ket": "Sewa bulan ke-1 + deposit",
+      "jumlah": 2100000,
+      "jatuhTempo": "2026-09-01",
+      "status": "lunas",
+      "dibuat": "2026-08-20T08:00:00.000Z",
+      "dibayarAt": "2026-09-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b20",
+        "catatan": "",
+        "at": "2026-09-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b2_2",
+      "bookingId": "b2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "pencariId": "u4",
+      "urut": 2,
+      "ket": "Sewa bulan ke-2",
+      "jumlah": 1050000,
+      "jatuhTempo": "2026-10-01",
+      "status": "lunas",
+      "dibuat": "2026-08-20T08:00:00.000Z",
+      "dibayarAt": "2026-10-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b21",
+        "catatan": "",
+        "at": "2026-10-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b2_3",
+      "bookingId": "b2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "pencariId": "u4",
+      "urut": 3,
+      "ket": "Sewa bulan ke-3",
+      "jumlah": 1050000,
+      "jatuhTempo": "2026-11-01",
+      "status": "lunas",
+      "dibuat": "2026-08-20T08:00:00.000Z",
+      "dibayarAt": "2026-12-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b22",
+        "catatan": "",
+        "at": "2026-11-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b2_4",
+      "bookingId": "b2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "pencariId": "u4",
+      "urut": 4,
+      "ket": "Sewa bulan ke-4",
+      "jumlah": 1050000,
+      "jatuhTempo": "2026-12-01",
+      "status": "menunggu",
+      "dibuat": "2026-08-20T08:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-88213",
+        "catatan": "Transfer dari rekening BNI",
+        "at": "2026-12-04T09:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b2_5",
+      "bookingId": "b2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "pencariId": "u4",
+      "urut": 5,
+      "ket": "Sewa bulan ke-5",
+      "jumlah": 1050000,
+      "jatuhTempo": "2027-01-01",
+      "status": "belum",
+      "dibuat": "2026-08-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b2_6",
+      "bookingId": "b2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "pencariId": "u4",
+      "urut": 6,
+      "ket": "Sewa bulan ke-6",
+      "jumlah": 1050000,
+      "jatuhTempo": "2027-02-01",
+      "status": "belum",
+      "dibuat": "2026-08-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b2_7",
+      "bookingId": "b2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "pencariId": "u4",
+      "urut": 7,
+      "ket": "Sewa bulan ke-7",
+      "jumlah": 1050000,
+      "jatuhTempo": "2027-03-01",
+      "status": "belum",
+      "dibuat": "2026-08-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b2_8",
+      "bookingId": "b2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "pencariId": "u4",
+      "urut": 8,
+      "ket": "Sewa bulan ke-8",
+      "jumlah": 1050000,
+      "jatuhTempo": "2027-04-01",
+      "status": "belum",
+      "dibuat": "2026-08-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b2_9",
+      "bookingId": "b2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "pencariId": "u4",
+      "urut": 9,
+      "ket": "Sewa bulan ke-9",
+      "jumlah": 1050000,
+      "jatuhTempo": "2027-05-01",
+      "status": "belum",
+      "dibuat": "2026-08-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b2_10",
+      "bookingId": "b2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "pencariId": "u4",
+      "urut": 10,
+      "ket": "Sewa bulan ke-10",
+      "jumlah": 1050000,
+      "jatuhTempo": "2027-06-01",
+      "status": "belum",
+      "dibuat": "2026-08-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b2_11",
+      "bookingId": "b2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "pencariId": "u4",
+      "urut": 11,
+      "ket": "Sewa bulan ke-11",
+      "jumlah": 1050000,
+      "jatuhTempo": "2027-07-01",
+      "status": "belum",
+      "dibuat": "2026-08-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b2_12",
+      "bookingId": "b2",
+      "kostId": "kost-putri-witanaharja-pamulang",
+      "pencariId": "u4",
+      "urut": 12,
+      "ket": "Sewa bulan ke-12",
+      "jumlah": 1050000,
+      "jatuhTempo": "2027-08-01",
+      "status": "belum",
+      "dibuat": "2026-08-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b5_1",
+      "bookingId": "b5",
+      "kostId": "cendana-kost-dekat-unpam-viktor",
+      "pencariId": "u7",
+      "urut": 1,
+      "ket": "Sewa bulan ke-1 + deposit",
+      "jumlah": 1350000,
+      "jatuhTempo": "2026-12-08",
+      "status": "belum",
+      "dibuat": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "g_b5_2",
+      "bookingId": "b5",
+      "kostId": "cendana-kost-dekat-unpam-viktor",
+      "pencariId": "u7",
+      "urut": 2,
+      "ket": "Sewa bulan ke-2",
+      "jumlah": 850000,
+      "jatuhTempo": "2027-01-10",
+      "status": "belum",
+      "dibuat": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "g_b5_3",
+      "bookingId": "b5",
+      "kostId": "cendana-kost-dekat-unpam-viktor",
+      "pencariId": "u7",
+      "urut": 3,
+      "ket": "Sewa bulan ke-3",
+      "jumlah": 850000,
+      "jatuhTempo": "2027-02-10",
+      "status": "belum",
+      "dibuat": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "g_b5_4",
+      "bookingId": "b5",
+      "kostId": "cendana-kost-dekat-unpam-viktor",
+      "pencariId": "u7",
+      "urut": 4,
+      "ket": "Sewa bulan ke-4",
+      "jumlah": 850000,
+      "jatuhTempo": "2027-03-10",
+      "status": "belum",
+      "dibuat": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "g_b5_5",
+      "bookingId": "b5",
+      "kostId": "cendana-kost-dekat-unpam-viktor",
+      "pencariId": "u7",
+      "urut": 5,
+      "ket": "Sewa bulan ke-5",
+      "jumlah": 850000,
+      "jatuhTempo": "2027-04-10",
+      "status": "belum",
+      "dibuat": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "g_b5_6",
+      "bookingId": "b5",
+      "kostId": "cendana-kost-dekat-unpam-viktor",
+      "pencariId": "u7",
+      "urut": 6,
+      "ket": "Sewa bulan ke-6",
+      "jumlah": 850000,
+      "jatuhTempo": "2027-05-10",
+      "status": "belum",
+      "dibuat": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "g_b7_1",
+      "bookingId": "b7",
+      "kostId": "astama-kost-pamulang",
+      "pencariId": "u7",
+      "urut": 1,
+      "ket": "Sewa bulan ke-1 + deposit",
+      "jumlah": 2600000,
+      "jatuhTempo": "2026-07-01",
+      "status": "lunas",
+      "dibuat": "2026-06-20T08:00:00.000Z",
+      "dibayarAt": "2026-07-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b70",
+        "catatan": "",
+        "at": "2026-07-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b7_2",
+      "bookingId": "b7",
+      "kostId": "astama-kost-pamulang",
+      "pencariId": "u7",
+      "urut": 2,
+      "ket": "Sewa bulan ke-2",
+      "jumlah": 1300000,
+      "jatuhTempo": "2026-08-01",
+      "status": "lunas",
+      "dibuat": "2026-06-20T08:00:00.000Z",
+      "dibayarAt": "2026-08-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b71",
+        "catatan": "",
+        "at": "2026-08-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b7_3",
+      "bookingId": "b7",
+      "kostId": "astama-kost-pamulang",
+      "pencariId": "u7",
+      "urut": 3,
+      "ket": "Sewa bulan ke-3",
+      "jumlah": 1300000,
+      "jatuhTempo": "2026-09-01",
+      "status": "lunas",
+      "dibuat": "2026-06-20T08:00:00.000Z",
+      "dibayarAt": "2026-09-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b72",
+        "catatan": "",
+        "at": "2026-09-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b7_4",
+      "bookingId": "b7",
+      "kostId": "astama-kost-pamulang",
+      "pencariId": "u7",
+      "urut": 4,
+      "ket": "Sewa bulan ke-4",
+      "jumlah": 1300000,
+      "jatuhTempo": "2026-10-01",
+      "status": "lunas",
+      "dibuat": "2026-06-20T08:00:00.000Z",
+      "dibayarAt": "2026-10-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b73",
+        "catatan": "",
+        "at": "2026-10-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b8_1",
+      "bookingId": "b8",
+      "kostId": "guest-house-kost-akomurasih",
+      "pencariId": "u8",
+      "urut": 1,
+      "ket": "Sewa bulan ke-1 + deposit",
+      "jumlah": 1950000,
+      "jatuhTempo": "2026-06-01",
+      "status": "lunas",
+      "dibuat": "2026-05-20T08:00:00.000Z",
+      "dibayarAt": "2026-06-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b80",
+        "catatan": "",
+        "at": "2026-06-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b8_2",
+      "bookingId": "b8",
+      "kostId": "guest-house-kost-akomurasih",
+      "pencariId": "u8",
+      "urut": 2,
+      "ket": "Sewa bulan ke-2",
+      "jumlah": 950000,
+      "jatuhTempo": "2026-07-01",
+      "status": "lunas",
+      "dibuat": "2026-05-20T08:00:00.000Z",
+      "dibayarAt": "2026-07-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b81",
+        "catatan": "",
+        "at": "2026-07-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b8_3",
+      "bookingId": "b8",
+      "kostId": "guest-house-kost-akomurasih",
+      "pencariId": "u8",
+      "urut": 3,
+      "ket": "Sewa bulan ke-3",
+      "jumlah": 950000,
+      "jatuhTempo": "2026-08-01",
+      "status": "lunas",
+      "dibuat": "2026-05-20T08:00:00.000Z",
+      "dibayarAt": "2026-08-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b82",
+        "catatan": "",
+        "at": "2026-08-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b8_4",
+      "bookingId": "b8",
+      "kostId": "guest-house-kost-akomurasih",
+      "pencariId": "u8",
+      "urut": 4,
+      "ket": "Sewa bulan ke-4",
+      "jumlah": 950000,
+      "jatuhTempo": "2026-09-01",
+      "status": "lunas",
+      "dibuat": "2026-05-20T08:00:00.000Z",
+      "dibayarAt": "2026-09-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b83",
+        "catatan": "",
+        "at": "2026-09-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b6_1",
+      "bookingId": "b6",
+      "kostId": "kost-putri-kontrakan-h-hasan",
+      "pencariId": "u8",
+      "urut": 1,
+      "ket": "Sewa bulan ke-1 + deposit",
+      "jumlah": 1250000,
+      "jatuhTempo": "2026-10-01",
+      "status": "lunas",
+      "dibuat": "2026-09-20T08:00:00.000Z",
+      "dibayarAt": "2026-10-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b60",
+        "catatan": "",
+        "at": "2026-10-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b6_2",
+      "bookingId": "b6",
+      "kostId": "kost-putri-kontrakan-h-hasan",
+      "pencariId": "u8",
+      "urut": 2,
+      "ket": "Sewa bulan ke-2",
+      "jumlah": 750000,
+      "jatuhTempo": "2026-11-01",
+      "status": "lunas",
+      "dibuat": "2026-09-20T08:00:00.000Z",
+      "dibayarAt": "2026-11-01T03:00:00.000Z",
+      "bukti": {
+        "metode": "Transfer Bank",
+        "referensi": "TRX-b61",
+        "catatan": "",
+        "at": "2026-11-01T02:00:00.000Z"
+      }
+    },
+    {
+      "id": "g_b6_3",
+      "bookingId": "b6",
+      "kostId": "kost-putri-kontrakan-h-hasan",
+      "pencariId": "u8",
+      "urut": 3,
+      "ket": "Sewa bulan ke-3",
+      "jumlah": 750000,
+      "jatuhTempo": "2026-12-01",
+      "status": "belum",
+      "dibuat": "2026-09-20T08:00:00.000Z",
+      "pengingat": 1,
+      "pengingatAt": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "id": "g_b6_4",
+      "bookingId": "b6",
+      "kostId": "kost-putri-kontrakan-h-hasan",
+      "pencariId": "u8",
+      "urut": 4,
+      "ket": "Sewa bulan ke-4",
+      "jumlah": 750000,
+      "jatuhTempo": "2027-01-01",
+      "status": "belum",
+      "dibuat": "2026-09-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b6_5",
+      "bookingId": "b6",
+      "kostId": "kost-putri-kontrakan-h-hasan",
+      "pencariId": "u8",
+      "urut": 5,
+      "ket": "Sewa bulan ke-5",
+      "jumlah": 750000,
+      "jatuhTempo": "2027-02-01",
+      "status": "belum",
+      "dibuat": "2026-09-20T08:00:00.000Z"
+    },
+    {
+      "id": "g_b6_6",
+      "bookingId": "b6",
+      "kostId": "kost-putri-kontrakan-h-hasan",
+      "pencariId": "u8",
+      "urut": 6,
+      "ket": "Sewa bulan ke-6",
+      "jumlah": 750000,
+      "jatuhTempo": "2027-03-01",
+      "status": "belum",
+      "dibuat": "2026-09-20T08:00:00.000Z"
+    }
+  ],
+  "sessions": {}
+}
