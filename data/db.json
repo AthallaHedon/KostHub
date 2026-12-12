@@ -660,7 +660,7 @@
           "status": "kosong"
         }
       ],
-      "dilihat": 145
+      "dilihat": 147
     },
     {
       "id": "kost-tikungan-pamulang",
@@ -930,7 +930,7 @@
           "status": "kosong"
         }
       ],
-      "dilihat": 358
+      "dilihat": 359
     },
     {
       "id": "cendana-kost-dekat-unpam-viktor",
@@ -1040,7 +1040,7 @@
           "status": "kosong"
         }
       ],
-      "dilihat": 221
+      "dilihat": 222
     }
   ],
   "booking": [
@@ -1387,7 +1387,8 @@
       "teks": "Selamat sore Bu, minggu depan boleh ada keluarga datang berkunjung?",
       "at": "2026-12-03T10:00:00.000Z",
       "dibaca": [
-        "u4"
+        "u4",
+        "u1"
       ]
     },
     {
@@ -1450,7 +1451,8 @@
       "teks": "Permisi Bu, kamar AC masih ada? Parkir motornya muat berapa?",
       "at": "2026-12-04T08:05:00.000Z",
       "dibaca": [
-        "u3"
+        "u3",
+        "u1"
       ]
     },
     {
@@ -1501,6 +1503,27 @@
         "u2"
       ],
       "otomatis": true
+    },
+    {
+      "id": "mb0024803b5",
+      "bookingId": "b1",
+      "fromId": "u2",
+      "teks": "Halo Andi, pengingat pembayaran dari Kost Tikungan Pamulang: tagihan \"Sewa bulan ke-2\" sebesar Rp 800.000 sudah lewat jatuh tempo 10 hari (jatuh tempo 1 Desember 2026). Mohon segera dibayar lewat menu Riwayat Sewa › Pembayaran. Terima kasih.",
+      "at": "2026-12-11T15:09:18.156Z",
+      "dibaca": [
+        "u2"
+      ],
+      "otomatis": true
+    },
+    {
+      "id": "m6f4b6cfa76",
+      "bookingId": "qa1aa05b843",
+      "fromId": "u7",
+      "teks": "Kamar masih tersedia?",
+      "at": "2026-12-11T15:15:43.666Z",
+      "dibaca": [
+        "u7"
+      ]
     }
   ],
   "tiket": [
@@ -1543,6 +1566,12 @@
       "kostId": "astama-kost-pamulang",
       "pencariId": "u3",
       "dibuat": "2026-12-04T08:05:00.000Z"
+    },
+    {
+      "id": "qa1aa05b843",
+      "kostId": "cendana-kost-dekat-unpam-viktor",
+      "pencariId": "u7",
+      "dibuat": "2026-12-11T15:15:43.666Z"
     }
   ],
   "survei": [
@@ -1767,8 +1796,8 @@
       "jatuhTempo": "2026-12-01",
       "status": "belum",
       "dibuat": "2026-10-20T08:00:00.000Z",
-      "pengingat": 1,
-      "pengingatAt": "2026-12-06T23:00:53.632Z"
+      "pengingat": 2,
+      "pengingatAt": "2026-12-11T15:09:18.156Z"
     },
     {
       "id": "g_b1_3",
@@ -2302,5 +2331,10 @@
       "dibuat": "2026-09-20T08:00:00.000Z"
     }
   ],
-  "sessions": {}
+  "sessions": {
+    "31a442f944897b5580e35cefc2defe9fd1c3ea32491b4c2503e17a0503016bf5": {
+      "uid": "u6",
+      "exp": 1797637005668
+    }
+  }
 }

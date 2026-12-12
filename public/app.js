@@ -121,7 +121,7 @@ document.addEventListener('click', e => {
   e.preventDefault(); go(a.getAttribute('href'));
 });
 addEventListener('popstate', route);
-const logo = () => `<i>${ic('building', 18)}</i><span>Kost<b>Hub</b></span>`;
+const logo = () => `<img class="logo-img" src="/img/logo-horizontal.png" alt="KostHub" width="145" height="28">`;
 const bd = n => n ? `<b class="dot-badge">${n}</b>` : '';
 function nav(L) {
   const me = S.me, B = S.badge || {};

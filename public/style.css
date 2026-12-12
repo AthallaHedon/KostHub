@@ -236,3 +236,8 @@ body{padding-bottom:0}
 .hero-art .slide img{width:100%;height:100%;aspect-ratio:auto;border-radius:0;border:0;box-shadow:none;object-fit:cover}
 .scap{position:absolute;left:0;right:0;bottom:0;padding:48px 20px 44px;background:linear-gradient(transparent,rgba(7,11,28,.85));color:#fff}.scap b{display:block;font-size:18px}.scap small{font-size:13px;color:#d7dcec}
 .sdots{position:absolute;left:0;right:0;bottom:16px;display:flex;justify-content:center;gap:7px;z-index:2}.sdots button{width:8px;height:8px;border-radius:99px;border:0;padding:0;background:rgba(255,255,255,.5);transition:.3s}.sdots button.on{width:24px;background:var(--or)}
+
+/* logo gambar */
+.logo-img{height:38px;width:auto;display:block}
+.foot .logo-img,.auth-l .logo-img{background:#fff;border-radius:12px;padding:6px 12px;height:46px;box-sizing:border-box}
+@media(max-width:720px){.logo-img{height:32px}}
